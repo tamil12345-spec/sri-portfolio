@@ -12,13 +12,14 @@ export const PERSON = {
   linkedin: 'linkedin.com/in/tamilarasi',
   linkedinUrl: 'https://www.linkedin.com/in/sritamilarasi-thangarasu-a4198a423',
   location: 'Nambiyur, Erode, Tamil Nadu',
+  resumeUrl: '/T.SriTamilarasi Resume.pdf',
 };
 
 export const SKILLS = [
   {
     category: 'Frontend',
     color: '#42b883',
-    items: ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap', 'React Hooks', 'React Router', 'Redux'],
+    items: ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap', 'React Hooks', 'React Router','Redux'],
   },
   {
     category: 'Backend',
@@ -28,7 +29,7 @@ export const SKILLS = [
   {
     category: 'Database',
     color: '#a78bfa',
-    items: ['MongoDB', 'Mongoose ODM', 'MySQL', 'CRUD Operations'],
+    items: ['MongoDB', 'Mongoose ODM','MySQL', 'CRUD Operations'],
   },
   {
     category: 'Tools',
@@ -58,18 +59,18 @@ export const PROJECTS = [
   {
     id: 'password-reset',
     title: 'Password Reset Flow',
-    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
+    stack: ['React.js', 'Node.js', 'MongoDB'],
     bullets: [
       'Developed a secure password reset system with email verification',
       'Implemented JWT/token-based password reset functionality',
       'Used bcrypt for secure password hashing',
     ],
-    github: 'https://github.com/tamil12345-spec/auth-frontend',
+     github: 'https://github.com/tamil12345-spec/auth-frontend',
     link: 'https://strong-bonbon-2772bc.netlify.app/login',
   },
-  {
 
-    id: 'tour-app',
+  {
+  id: 'tour-app',
     title: 'Tour Booking App',
     stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     bullets: [
@@ -80,19 +81,18 @@ export const PROJECTS = [
     github: 'https://github.com/tamil12345-spec/tour-frontend',
     link: 'https://harmonious-meringue-959647.netlify.app/',
   },
-  {
+   {
     id: 'movie-search',
-  title: 'Movie Searching App',
-  stack: ['React.js', 'React Router', 'Redux Toolkit', 'OMDb API'],
-  bullets: [
-    'Built a full-featured movie search app using React and Redux Toolkit for state management',
-    'Integrated the OMDb API with search, type-based filtering, pagination, and a detailed movie view',
-    'Implemented a favorites system with Redux and localStorage persistence, plus error handling for failed requests',
-  ],
-    github: 'https://github.com/tamil12345-spec/movies2',
+    title: 'Movie Searching App',
+    stack: ['React.js', 'React Router', 'Redux Toolkit', 'OMDb API'],
+    bullets: [
+      'Built a full-featured movie search app using React and Redux Toolkit for state management',
+      'Integrated the OMDb API with search, type-based filtering, pagination, and a detailed movie view',
+      'Implemented a favorites system with Redux and localStorage persistence, plus error handling for failed requests',
+    ],
+     github: 'https://github.com/tamil12345-spec/movies2',
     link: 'https://idyllic-malasada-70142e.netlify.app/',
   },
-
 ];
 
 export const EDUCATION = [
@@ -113,12 +113,15 @@ export const EDUCATION = [
   },
 ];
 
-export const CERTIFICATION = {
-  title: 'MERN Stack Developer — Full Stack Web Development',
-  issuer: 'GUVI · IIT Madras Research Park, Chennai',
-  year: '2025',
-  credentialUrl: 'https://v2.zenclass.in/certificateDownload/eYRWgwGw7utcKirZ',
-};
+// Plural array — supports one certificate today, more later without changing App.jsx
+export const CERTIFICATIONS = [
+  {
+    title: 'MERN Stack Developer — Full Stack Web Development',
+    issuer: 'GUVI · IIT Madras Research Park, Chennai',
+    year: '2025',
+    credentialUrl: 'https://v2.zenclass.in/certificateDownload/eYRWgwGw7utcKirZ',
+  },
+];
 
 export const STRENGTHS = ['Quick Learner', 'Problem Solver', 'Team Player', 'Attention to Detail'];
 export const LANGUAGES = ['Tamil', 'English'];

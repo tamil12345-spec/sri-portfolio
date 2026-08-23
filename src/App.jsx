@@ -1,5 +1,5 @@
-import { Github, Linkedin, Mail, Phone, MapPin, ChevronRight, Award, Code2, ExternalLink } from 'lucide-react';
-import { PERSON, SKILLS, PROJECTS, EDUCATION, CERTIFICATION, STRENGTHS, LANGUAGES } from './data/portfolio';
+import { Github, Linkedin, Mail, Phone, MapPin, ChevronRight, Award, Code2, ExternalLink, Download } from 'lucide-react';
+import { PERSON, SKILLS, PROJECTS, EDUCATION, CERTIFICATIONS, STRENGTHS, LANGUAGES } from './data/portfolio';
 
 const NAV_LINKS = [
   { label: 'About',     href: '#about' },
@@ -125,6 +125,11 @@ function Hero() {
           <a href="#projects" onClick={e => scrollTo(e, '#projects')} className="btn-primary">
             View Projects
           </a>
+          {PERSON.resumeUrl && (
+            <a href={PERSON.resumeUrl} download className="btn-primary" style={{ background: '#0f172a' }}>
+              <Download size={14}/> Download Resume
+            </a>
+          )}
           <a href={PERSON.githubUrl} target="_blank" rel="noreferrer" className="btn-ghost">
             <Github size={14}/> GitHub
           </a>
@@ -295,25 +300,35 @@ function Education() {
             </div>
           </div>
 
-          {/* Certification */}
+          {/* Certifications — supports one or many */}
           <div>
             <p className="font-space font-bold text-xs uppercase tracking-wider mb-4" style={{ color: '#94a3b8' }}>
-              Certification
+              Certification{CERTIFICATIONS.length > 1 ? 's' : ''}
             </p>
-            <div className="cert-card h-full flex items-start gap-4">
-              <div className="w-12 h-12 rounded-xl flex items-center justify-center shrink-0"
-                style={{ background: 'rgba(45,168,112,0.15)' }}>
-                <Award size={22} style={{ color: '#2da870' }} />
-              </div>
-              <div>
-                <p className="font-mono text-[9px] uppercase tracking-widest mb-1.5" style={{ color: '#2da870' }}>
-                  {CERTIFICATION.year}
-                </p>
-                <h3 className="font-space font-bold text-sm mb-1" style={{ color: '#0f172a' }}>
-                  {CERTIFICATION.title}
-                </h3>
-                <p className="text-xs" style={{ color: '#64748b' }}>{CERTIFICATION.issuer}</p>
-              </div>
+            <div className="space-y-3">
+              {CERTIFICATIONS.map((cert, i) => (
+                <div key={i} className="cert-card flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-xl flex items-center justify-center shrink-0"
+                    style={{ background: 'rgba(45,168,112,0.15)' }}>
+                    <Award size={22} style={{ color: '#2da870' }} />
+                  </div>
+                  <div>
+                    <p className="font-mono text-[9px] uppercase tracking-widest mb-1.5" style={{ color: '#2da870' }}>
+                      {cert.year}
+                    </p>
+                    <h3 className="font-space font-bold text-sm mb-1" style={{ color: '#0f172a' }}>
+                      {cert.title}
+                    </h3>
+                    <p className="text-xs" style={{ color: '#64748b' }}>{cert.issuer}</p>
+                    {cert.credentialUrl && (
+                      <a href={cert.credentialUrl} target="_blank" rel="noreferrer"
+                        className="text-xs font-semibold mt-1.5 inline-block" style={{ color: '#2da870' }}>
+                        View Certificate →
+                      </a>
+                    )}
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </div>
