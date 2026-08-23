@@ -1,0 +1,2051 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex.Dev - Premium Multi-Page Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-space { font-family: 'Space Grotesk', sans-serif; }
+        .font-mono { font-family: 'JetBrains Mono', monospace; }
+        
+      #nav-fresher {
+        
+        
+        
+        
+        
+      }
+      
+      
+      
+      
+    
+
+      #hero-fresher {
+        
+        
+        
+        
+        
+      }
+      
+      
+      
+      
+    
+
+      #stats-fresher {
+        
+        
+        
+        
+        
+      }
+      
+      
+      
+      
+    
+
+      #feat-fresher {
+        
+        
+        
+        
+        
+      }
+      
+      
+      
+      
+    
+
+      #timeline-fresher {
+        
+        
+        
+        
+        
+      }
+      
+      
+      
+      
+    
+
+      #gallery-fresher {
+        
+        
+        
+        
+        
+      }
+      
+      
+      
+      
+    
+
+      #test-fresher {
+        
+        
+        
+        
+        
+      }
+      
+      
+      
+      
+    
+
+      #contact-fresher {
+        
+        
+        
+        
+        
+      }
+      
+      
+      
+      
+    
+
+      #foot-fresher {
+        
+        
+        
+        
+        
+      }
+      
+      
+      
+      
+    
+    </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 antialiased min-h-screen flex flex-col justify-between">
+
+    <!-- SHARED NAVIGATION HEADER -->
+    <header id="nav-fresher" class="bg-white/95 text-slate-900 border-b border-slate-100 backdrop-blur-md sticky top-0 z-50 px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+            <div class="bg-indigo-600 text-white w-8 h-8 flex items-center justify-center rounded-lg shadow-xs">
+                <i data-lucide="terminal" class="w-4 h-4"></i>
+            </div>
+            <div class="flex flex-col">
+                <span class="font-space font-extrabold uppercase tracking-wider text-sm text-slate-900">Alex.Dev</span>
+                
+            </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-wider text-slate-400">
+            
+            <button onclick="navigateTo('home')" class="nav-btn text-indigo-600 border-b-2 border-indigo-600 pb-1" id="btn-home">Overview</button>
+            <button onclick="navigateTo('projects')" class="nav-btn hover:text-slate-700 pb-1" id="btn-projects">Academic Projects</button>
+            <button onclick="navigateTo('playground')" class="nav-btn hover:text-slate-700 pb-1" id="btn-playground">Developer Terminal</button>
+            <button onclick="navigateTo('quiz')" class="nav-btn hover:text-slate-700 pb-1" id="btn-quiz">Skill Challenge</button>
+            
+        </nav>
+
+        <div>
+            <button onclick="openBookingTab()" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg text-xs font-bold uppercase tracking-wider transition-all hover:scale-[1.02]">
+                Hire Alex
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN APP VIEW CONTAINER -->
+    <main class="flex-grow w-full max-w-7xl mx-auto py-8 px-6">
+        
+        <!-- 100% DYNAMIC LANDING VIEW COMPILING THE SECTIONS ORDER EXACTLY -->
+        <div id="page-home" class="page-view space-y-6">
+            
+        <div id="hero-fresher" class="py-20 px-8 bg-white text-slate-800 border border-slate-100 shadow-xs rounded-2xl shadow-xs my-4">
+          <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-4  text-left">
+              <h1 class="text-2xl md:text-4xl font-extrabold tracking-tight font-space leading-tight">Building performant, visually polished web apps & system architectures.</h1>
+              <p class="text-xs md:text-sm opacity-80 leading-relaxed max-w-xl ">Recent Computer Science & Engineering graduate specializing in TypeScript, React, and server-side backend design. Driven to solve complex logical problems with clean, scalable, and fully type-safe code.</p>
+              <div class="flex flex-wrap gap-3 justify-start">
+                <button onclick="triggerInteractiveConfetti()" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-sm">Explore Projects</button>
+                <button class="px-5 py-2.5 border border-slate-200 hover:bg-slate-50 text-slate-600 font-bold text-xs uppercase tracking-wider rounded-lg transition-all">Launch Terminal</button>
+              </div>
+            </div>
+            <div class="lg:col-span-5 flex justify-center ">
+              <div class="relative w-full aspect-square max-w-sm rounded-2xl overflow-hidden shadow-md border border-slate-100">
+                <img referrerPolicy="no-referrer" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="Hero Image" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      <div id="stats-fresher" class="py-12 px-6 bg-slate-50 text-slate-800 border border-slate-100 rounded-2xl shadow-xs my-4">
+        <div class="max-w-6xl mx-auto space-y-6">
+          
+            <div class="text-center max-w-2xl mx-auto">
+              <h2 class="text-xl md:text-2xl font-extrabold tracking-tight font-space">Academic & Programming Rigor</h2>
+              <p class="text-xs opacity-75 mt-1">Quantitative metrics demonstrating a strong foundation in computational theory and practical software development.</p>
+            </div>
+          
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            
+              <div class="p-4 rounded-xl border border-slate-100 bg-white/60 backdrop-blur-xs flex flex-col text-center items-center justify-center mx-auto text-center space-y-1 shadow-xs">
+                
+                  <div class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center mb-1">
+                    <i data-lucide="award" class="w-4 h-4"></i>
+                  </div>
+                
+                <span class="text-xl md:text-2xl font-extrabold font-space text-indigo-600 block">3.94 / 4.00</span>
+                <span class="text-[9px] font-bold uppercase tracking-wider text-slate-500 block">Major Cumulative GPA</span>
+              </div>
+            
+              <div class="p-4 rounded-xl border border-slate-100 bg-white/60 backdrop-blur-xs flex flex-col text-center items-center justify-center mx-auto text-center space-y-1 shadow-xs">
+                
+                  <div class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center mb-1">
+                    <i data-lucide="code" class="w-4 h-4"></i>
+                  </div>
+                
+                <span class="text-xl md:text-2xl font-extrabold font-space text-indigo-600 block">24K+ Lines</span>
+                <span class="text-[9px] font-bold uppercase tracking-wider text-slate-500 block">Checked-In Code Lines</span>
+              </div>
+            
+              <div class="p-4 rounded-xl border border-slate-100 bg-white/60 backdrop-blur-xs flex flex-col text-center items-center justify-center mx-auto text-center space-y-1 shadow-xs">
+                
+                  <div class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center mb-1">
+                    <i data-lucide="cpu" class="w-4 h-4"></i>
+                  </div>
+                
+                <span class="text-xl md:text-2xl font-extrabold font-space text-indigo-600 block">12+ Languages</span>
+                <span class="text-[9px] font-bold uppercase tracking-wider text-slate-500 block">Academic Tech Stack</span>
+              </div>
+            
+              <div class="p-4 rounded-xl border border-slate-100 bg-white/60 backdrop-blur-xs flex flex-col text-center items-center justify-center mx-auto text-center space-y-1 shadow-xs">
+                
+                  <div class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center mb-1">
+                    <i data-lucide="checksquare" class="w-4 h-4"></i>
+                  </div>
+                
+                <span class="text-xl md:text-2xl font-extrabold font-space text-indigo-600 block">250+ Solved</span>
+                <span class="text-[9px] font-bold uppercase tracking-wider text-slate-500 block">Leetcode Algorithms</span>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div id="feat-fresher" class="py-12 px-6 bg-white text-slate-800 border border-slate-100 shadow-xs rounded-2xl shadow-xs my-4">
+        <div class="max-w-6xl mx-auto space-y-8">
+          
+            <div class="text-center max-w-2xl mx-auto">
+              <h2 class="text-xl md:text-2xl font-extrabold tracking-tight font-space">Technical Competencies & Tools</h2>
+              <p class="text-xs opacity-75 mt-1">Hands-on practical development skills honed through intensive lab sessions, custom API development, and software design.</p>
+            </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+              <div class="bg-white/90 backdrop-blur-xs p-5 rounded-xl border border-slate-100 hover:border-indigo-100 hover:shadow-md transition-all flex flex-col space-y-3">
+                
+                  <div class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center">
+                    <i data-lucide="layout" class="w-5 h-5"></i>
+                  </div>
+                
+                <h3 class="font-space font-bold text-slate-900 text-sm">Modern Frontend Web</h3>
+                <p class="text-xs text-slate-500 leading-relaxed">Building fully responsive user interfaces with React, Next.js, and Tailwind CSS. Obsessed with high-performance HMR rendering and fluid layout transitions.</p>
+              </div>
+              
+              <div class="bg-white/90 backdrop-blur-xs p-5 rounded-xl border border-slate-100 hover:border-indigo-100 hover:shadow-md transition-all flex flex-col space-y-3">
+                
+                  <div class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center">
+                    <i data-lucide="database" class="w-5 h-5"></i>
+                  </div>
+                
+                <h3 class="font-space font-bold text-slate-900 text-sm">Backend API Engineering</h3>
+                <p class="text-xs text-slate-500 leading-relaxed">Designing performant, stateless REST and GraphQL APIs using Node.js, Express, and NestJS. Expertly optimizing PostgreSQL and Redis queries.</p>
+              </div>
+              
+              <div class="bg-white/90 backdrop-blur-xs p-5 rounded-xl border border-slate-100 hover:border-indigo-100 hover:shadow-md transition-all flex flex-col space-y-3">
+                
+                  <div class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center">
+                    <i data-lucide="shield" class="w-5 h-5"></i>
+                  </div>
+                
+                <h3 class="font-space font-bold text-slate-900 text-sm">Systems & Cloud Ops</h3>
+                <p class="text-xs text-slate-500 leading-relaxed">Managing secure container deployments with Docker, automated CI/CD workflows, and clean cloud infrastructure via Terraform.</p>
+              </div>
+              
+          </div>
+        </div>
+      </div>
+      
+      <div id="timeline-fresher" class="py-12 px-6 bg-slate-50 text-slate-800 border border-slate-100 rounded-2xl shadow-xs my-4">
+        <div class="max-w-4xl mx-auto space-y-8">
+          
+            <div class="text-left max-w-2xl ">
+              <h2 class="text-xl md:text-2xl font-extrabold tracking-tight font-space">Academic & Professional Timeline</h2>
+              <p class="text-xs text-slate-500 leading-relaxed mt-1">Milestones showing the path from theoretical algorithms to modern real-world deployments.</p>
+            </div>
+          
+          <div class="relative pl-6 border-l-2 border-dashed border-indigo-100 space-y-6">
+            
+              <div class="relative group">
+                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full border-2 border-indigo-600 bg-white group-hover:bg-indigo-600 transition-colors flex items-center justify-center">
+                  <div class="w-1 h-1 bg-indigo-600 rounded-full group-hover:bg-white transition-colors"></div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-100 hover:border-indigo-100 transition-all text-left">
+                  <span class="text-[9px] font-mono font-bold bg-indigo-50 text-indigo-600 px-1.5 py-0.5 rounded">Step 1</span>
+                  <h3 class="font-space font-bold text-slate-900 text-xs mt-1.5">Bachelor of Science in Computer Science & Engineering</h3>
+                  <p class="text-[10px] text-slate-400 leading-relaxed mt-1">Graduated with First Class Honours. Specialized in Advanced Software Architectures, Distributed Systems, and Database Optimizations.</p>
+                </div>
+              </div>
+            
+              <div class="relative group">
+                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full border-2 border-indigo-600 bg-white group-hover:bg-indigo-600 transition-colors flex items-center justify-center">
+                  <div class="w-1 h-1 bg-indigo-600 rounded-full group-hover:bg-white transition-colors"></div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-100 hover:border-indigo-100 transition-all text-left">
+                  <span class="text-[9px] font-mono font-bold bg-indigo-50 text-indigo-600 px-1.5 py-0.5 rounded">Step 2</span>
+                  <h3 class="font-space font-bold text-slate-900 text-xs mt-1.5">Software Engineer Intern — Atelier8 Zurich</h3>
+                  <p class="text-[10px] text-slate-400 leading-relaxed mt-1">Optimized high-throughput REST backend services using TypeScript and Node.js. Successfully refactored database index maps, reducing cold API response latency by 28%.</p>
+                </div>
+              </div>
+            
+              <div class="relative group">
+                <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full border-2 border-indigo-600 bg-white group-hover:bg-indigo-600 transition-colors flex items-center justify-center">
+                  <div class="w-1 h-1 bg-indigo-600 rounded-full group-hover:bg-white transition-colors"></div>
+                </div>
+                <div class="bg-white p-4 rounded-xl border border-slate-100 hover:border-indigo-100 transition-all text-left">
+                  <span class="text-[9px] font-mono font-bold bg-indigo-50 text-indigo-600 px-1.5 py-0.5 rounded">Step 3</span>
+                  <h3 class="font-space font-bold text-slate-900 text-xs mt-1.5">Lead Architect — SmartCity IoT Hackathon Champion</h3>
+                  <p class="text-[10px] text-slate-400 leading-relaxed mt-1">Led a cross-functional squad of 4 developers to engineer an interactive air-quality telemetric grid utilizing Express APIs and hardware-simulated microcontrollers.</p>
+                </div>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div id="gallery-fresher" class="py-12 px-6 bg-white text-slate-800 border border-slate-100 shadow-xs rounded-2xl shadow-xs my-4">
+        <div class="max-w-6xl mx-auto space-y-8">
+          
+            <div class="text-center max-w-2xl mx-auto">
+              <h2 class="text-xl md:text-2xl font-extrabold tracking-tight font-space">Selected Capstone Engineering Projects</h2>
+              <p class="text-xs opacity-75 mt-1">Direct visual inspect of key systems built and maintained in my developer workspace.</p>
+            </div>
+          
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            
+              <div class="group relative overflow-hidden aspect-square rounded-xl border border-slate-100 shadow-xs cursor-pointer">
+                <img referrerPolicy="no-referrer" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="EduConnect LMS Web App" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex flex-col justify-end p-3 text-white">
+                  <h4 class="font-space font-bold text-xs">EduConnect LMS Web App</h4>
+                  <p class="text-[9px] text-slate-300">React, Express & Socket.io Live Chats</p>
+                </div>
+              </div>
+              
+              <div class="group relative overflow-hidden aspect-square rounded-xl border border-slate-100 shadow-xs cursor-pointer">
+                <img referrerPolicy="no-referrer" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="VisionTag CNN Model" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex flex-col justify-end p-3 text-white">
+                  <h4 class="font-space font-bold text-xs">VisionTag CNN Model</h4>
+                  <p class="text-[9px] text-slate-300">Computer Vision Image Labeler in PyTorch</p>
+                </div>
+              </div>
+              
+              <div class="group relative overflow-hidden aspect-square rounded-xl border border-slate-100 shadow-xs cursor-pointer">
+                <img referrerPolicy="no-referrer" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="MicroC Assembler & Compiler" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex flex-col justify-end p-3 text-white">
+                  <h4 class="font-space font-bold text-xs">MicroC Assembler & Compiler</h4>
+                  <p class="text-[9px] text-slate-300">Custom recursive descent parser in C++</p>
+                </div>
+              </div>
+              
+              <div class="group relative overflow-hidden aspect-square rounded-xl border border-slate-100 shadow-xs cursor-pointer">
+                <img referrerPolicy="no-referrer" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="SmartFleet Grid Telemetry" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex flex-col justify-end p-3 text-white">
+                  <h4 class="font-space font-bold text-xs">SmartFleet Grid Telemetry</h4>
+                  <p class="text-[9px] text-slate-300">Real-time vehicle GPS visual dashboard</p>
+                </div>
+              </div>
+              
+          </div>
+        </div>
+      </div>
+      
+      <div id="test-fresher" class="py-12 px-6 bg-slate-50 text-slate-800 border border-slate-100 rounded-2xl shadow-xs my-4">
+        <div class="max-w-6xl mx-auto space-y-8">
+          
+            <div class="text-center max-w-2xl mx-auto">
+              <h2 class="text-xl md:text-2xl font-extrabold tracking-tight font-space">Endorsements & Recommendations</h2>
+              <p class="text-xs opacity-75 mt-1">Honest reviews from university professors and industry supervisors.</p>
+            </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+              <div class="bg-white p-5 rounded-xl border border-slate-100 hover:shadow-md transition-all flex flex-col justify-between space-y-3 shadow-xs">
+                <p class="text-xs text-slate-600 italic">"Alex displays rare programmatic maturity. His capstone compiler execution and multi-threaded database server was built with stunning structural precision."</p>
+                <div class="flex items-center gap-2 pt-2 border-t border-slate-50">
+                  <div class="w-7 h-7 rounded-full bg-indigo-100 text-indigo-600 font-bold text-[10px] flex items-center justify-center">
+                    D
+                  </div>
+                  <div>
+                    <h4 class="font-space font-bold text-[11px] text-slate-900">Dr. Julian Voss</h4>
+                    <p class="text-[9px] text-slate-400">Professor of Distributed Systems</p>
+                  </div>
+                </div>
+              </div>
+            
+              <div class="bg-white p-5 rounded-xl border border-slate-100 hover:shadow-md transition-all flex flex-col justify-between space-y-3 shadow-xs">
+                <p class="text-xs text-slate-600 italic">"A stellar intern! Alex writes immaculate, type-safe code and handles code review cycles with humility. He will make an outstanding addition to any development team."</p>
+                <div class="flex items-center gap-2 pt-2 border-t border-slate-50">
+                  <div class="w-7 h-7 rounded-full bg-indigo-100 text-indigo-600 font-bold text-[10px] flex items-center justify-center">
+                    C
+                  </div>
+                  <div>
+                    <h4 class="font-space font-bold text-[11px] text-slate-900">Chloe Dupont</h4>
+                    <p class="text-[9px] text-slate-400">Senior Engineering Manager, Atelier8</p>
+                  </div>
+                </div>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+      
+      <div id="contact-fresher" class="py-20 px-8 bg-white text-slate-800 border border-slate-100 shadow-xs rounded-2xl shadow-xs my-4">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center text-left">
+          <div class="space-y-3">
+            <h2 class="text-xl md:text-2xl font-extrabold tracking-tight font-space">Let's collaborate on future codebases</h2>
+            <p class="text-xs text-slate-500 leading-relaxed">I am actively seeking full-time Graduate or Junior Software Engineer roles. Drop a line to discuss roles, test assignments, or schedule interviews!</p>
+            
+          </div>
+          <div class="bg-white p-5 rounded-xl border border-slate-100 shadow-sm space-y-3">
+            <input type="text" placeholder="Full Name" id="contact-name" class="w-full px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-lg text-xs focus:outline-none">
+            <input type="email" placeholder="Email Address" id="contact-email" class="w-full px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-lg text-xs focus:outline-none">
+            <textarea rows="2" placeholder="Your inquiry..." id="contact-message" class="w-full px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-lg text-xs focus:outline-none resize-none"></textarea>
+            <button onclick="triggerDynamicContactSubmit()" class="w-full py-2 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-xs">
+              Initiate Chat
+            </button>
+          </div>
+        </div>
+      </div>
+      
+        </div>
+
+        <!-- STYLED PRESET TABS AND INTERACTIVE WIDGETS -->
+        
+    <!-- PROJECT EXPLORER -->
+    <div id="page-projects" class="page-view hidden space-y-6">
+        <div class="bg-indigo-950 text-white p-6 rounded-2xl space-y-1">
+            <span class="text-[9px] font-bold uppercase tracking-widest text-indigo-300 font-mono">Portfolio Labs</span>
+            <h2 class="text-xl font-bold font-space font-semibold">Academic & Capstone Projects</h2>
+            <p class="text-xs text-indigo-100 max-w-2xl">Filter and inspect engineering artifacts and functional demos built during my coursework and personal research.</p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 items-center justify-between">
+            <input type="text" id="projectSearch" oninput="filterFresherProjects()" placeholder="Search project tags, title, tech..." class="w-full sm:w-64 px-3 py-2 bg-slate-50 border rounded-lg text-xs focus:outline-indigo-500" />
+            <div class="flex gap-1 overflow-x-auto w-full sm:w-auto pb-1 sm:pb-0">
+                <button onclick="filterFresherCategory('all')" id="fresher-cat-all" class="fresher-cat-btn px-3 py-1 bg-indigo-600 text-white font-bold text-[10px] rounded uppercase tracking-wider">All Projects</button>
+                <button onclick="filterFresherCategory('web')" id="fresher-cat-web" class="fresher-cat-btn px-3 py-1 text-slate-600 hover:bg-slate-50 font-bold text-[10px] rounded uppercase tracking-wider">Web Apps</button>
+                <button onclick="filterFresherCategory('systems')" id="fresher-cat-systems" class="fresher-cat-btn px-3 py-1 text-slate-600 hover:bg-slate-50 font-bold text-[10px] rounded uppercase tracking-wider">Systems</button>
+                <button onclick="filterFresherCategory('ai')" id="fresher-cat-ai" class="fresher-cat-btn px-3 py-1 text-slate-600 hover:bg-slate-50 font-bold text-[10px] rounded uppercase tracking-wider">AI & ML</button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="fresher-projects-grid">
+            <!-- Project 1 -->
+            <div class="fresher-project-card bg-white rounded-xl border border-slate-100 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col" data-category="web" data-tags="react,typescript,tailwind,node,socket.io">
+                <div class="h-40 bg-slate-100 relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="EduConnect" class="w-full h-full object-cover">
+                    <span class="absolute top-2 right-2 px-1.5 py-0.5 bg-indigo-600 text-white font-mono text-[8px] font-bold uppercase rounded">Fullstack</span>
+                </div>
+                <div class="p-4 flex-grow flex flex-col justify-between space-y-3">
+                    <div class="space-y-1.5 text-left">
+                        <span class="text-[9px] font-bold text-indigo-600 tracking-wider uppercase font-mono">React / Node / Socket.io</span>
+                        <h4 class="font-bold text-slate-900 text-sm font-space">EduConnect LMS Web App</h4>
+                        <p class="text-[11px] text-slate-500 leading-relaxed">A learning management portal with real-time class chat rooms, instant notifications, quiz modules, and grade dashboards.</p>
+                    </div>
+                    <button onclick="showProjectDemo('educonnect')" class="w-full py-1.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-bold text-[10px] uppercase tracking-wider rounded transition-colors">Run Live Demo</button>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="fresher-project-card bg-white rounded-xl border border-slate-100 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col" data-category="ai" data-tags="python,pytorch,vision,cnn">
+                <div class="h-40 bg-slate-100 relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1527474305487-b87b222841cc?auto=format&fit=crop&w=600&q=80" alt="VisionTag" class="w-full h-full object-cover">
+                    <span class="absolute top-2 right-2 px-1.5 py-0.5 bg-indigo-600 text-white font-mono text-[8px] font-bold uppercase rounded">Deep Learning</span>
+                </div>
+                <div class="p-4 flex-grow flex flex-col justify-between space-y-3">
+                    <div class="space-y-1.5 text-left">
+                        <span class="text-[9px] font-bold text-indigo-600 tracking-wider uppercase font-mono">Python / PyTorch / OpenCV</span>
+                        <h4 class="font-bold text-slate-900 text-sm font-space">VisionTag CNN Model</h4>
+                        <p class="text-[11px] text-slate-500 leading-relaxed">A custom convolutional neural network (CNN) trained on CIFAR-10, achieving 92.4% validation accuracy with real-time video labelling.</p>
+                    </div>
+                    <button onclick="showProjectDemo('visiontag')" class="w-full py-1.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-bold text-[10px] uppercase tracking-wider rounded transition-colors">Run Live Demo</button>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="fresher-project-card bg-white rounded-xl border border-slate-100 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col" data-category="systems" data-tags="c++,compilers,assembly">
+                <div class="h-40 bg-slate-100 relative overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=600&q=80" alt="Compiler" class="w-full h-full object-cover">
+                    <span class="absolute top-2 right-2 px-1.5 py-0.5 bg-indigo-600 text-white font-mono text-[8px] font-bold uppercase rounded">Low-Level</span>
+                </div>
+                <div class="p-4 flex-grow flex flex-col justify-between space-y-3">
+                    <div class="space-y-1.5 text-left">
+                        <span class="text-[9px] font-bold text-indigo-600 tracking-wider uppercase font-mono">C++ / x86 Assembly</span>
+                        <h4 class="font-bold text-slate-900 text-sm font-space">MicroC Compiler Engine</h4>
+                        <p class="text-[11px] text-slate-500 leading-relaxed">A hand-written lexical analyzer, recursive descent parser, and AST code-generator producing compliant x86 assembly.</p>
+                    </div>
+                    <button onclick="showProjectDemo('compiler')" class="w-full py-1.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-bold text-[10px] uppercase tracking-wider rounded transition-colors">Run Live Demo</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- DEMO SIMULATOR MODAL -->
+        <div id="demoModal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center z-50 p-4">
+            <div class="bg-slate-950 text-white border border-slate-800 rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl flex flex-col">
+                <div class="p-4 bg-slate-900 border-b border-slate-800 flex justify-between items-center">
+                    <div class="flex items-center gap-2">
+                        <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                        <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                        <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                        <span id="demoModalTitle" class="text-xs font-mono ml-2 text-slate-300">Live Demo Terminal</span>
+                    </div>
+                    <button onclick="closeProjectDemo()" class="text-slate-400 hover:text-white font-bold text-lg">&times;</button>
+                </div>
+                <div class="p-5 font-mono text-[11px] space-y-4 max-h-[350px] overflow-y-auto bg-slate-950 text-left leading-relaxed" id="demoTerminalOutput">
+                    <!-- Loaded dynamically -->
+                </div>
+                <div class="p-4 bg-slate-900 border-t border-slate-800 text-right">
+                    <button onclick="closeProjectDemo()" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg text-[10px] font-bold uppercase tracking-wider">Close Simulator</button>
+                </div>
+            </div>
+        </div>
+
+        
+    </div>
+
+    <!-- TERMINAL PLAYGROUND -->
+    <div id="page-playground" class="page-view hidden space-y-6">
+        <div class="max-w-3xl mx-auto bg-slate-950 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl flex flex-col min-h-[480px]">
+            <!-- Terminal Header -->
+            <div class="bg-slate-900 px-4 py-3 border-b border-slate-800 flex items-center justify-between">
+                <div class="flex items-center gap-1.5">
+                    <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                    <span class="font-mono text-[10px] text-slate-400 ml-2">guest@alex-dev:~ (ssh)</span>
+                </div>
+                <span class="font-mono text-[9px] text-indigo-400 font-semibold">interactive connection established</span>
+            </div>
+
+            <!-- Terminal Body -->
+            <div id="terminal-body" class="p-5 font-mono text-[11px] text-slate-300 space-y-3 flex-grow overflow-y-auto max-h-[380px] text-left leading-relaxed">
+                <div class="text-indigo-400 font-bold">Welcome to Alex's Developer Shell & Interactive Resume!</div>
+                <div class="text-slate-400">Type <span class="text-indigo-300 font-bold underline">help</span> to list available shell commands and query my credentials dynamically.</div>
+                <div id="terminal-history" class="space-y-2"></div>
+            </div>
+
+            <!-- Terminal Input Line -->
+            <div class="bg-slate-900/60 px-5 py-3 border-t border-slate-800 flex items-center gap-2">
+                <span class="font-mono text-indigo-400 text-xs">guest@alex-dev:~$</span>
+                <input type="text" id="terminal-input" onkeydown="handleTerminalCommand(event)" placeholder="Type help and press Enter..." class="flex-grow bg-transparent border-none text-xs font-mono text-emerald-400 focus:outline-none placeholder-slate-700" autocomplete="off" />
+            </div>
+        </div>
+        
+    </div>
+
+    <!-- DEVELOPER QUIZ -->
+    <div id="page-quiz" class="page-view hidden space-y-6">
+        <div class="max-w-xl mx-auto bg-white border border-slate-100 shadow-md rounded-2xl overflow-hidden p-6 space-y-6 text-slate-700">
+            <div class="text-center space-y-1">
+                <span class="text-[9px] font-bold uppercase tracking-wider text-indigo-600 block">Hiring Manager Toolkit</span>
+                <h2 class="text-lg font-bold font-space text-slate-900 font-semibold">Developer Interview Quiz</h2>
+                <p class="text-xs text-slate-500">Test my expertise! Answer 4 curated technical questions based on standard engineering interviews.</p>
+            </div>
+
+            <div id="quiz-question-container" class="space-y-4">
+                <div class="p-4 bg-indigo-50/50 border border-indigo-100 rounded-xl">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-[9px] font-mono text-indigo-600 font-bold" id="quiz-question-number">Question 1 of 4</span>
+                        <span class="text-[9px] font-mono text-slate-400 font-bold font-semibold" id="quiz-score-indicator">Current Score: 0/0</span>
+                    </div>
+                    <p class="font-space font-bold text-slate-900 text-xs text-left" id="quiz-question-text">Loading question...</p>
+                </div>
+
+                <div class="flex flex-col gap-2" id="quiz-options-container">
+                    <!-- Options loaded dynamically -->
+                </div>
+            </div>
+
+            <div id="quiz-feedback-container" class="hidden p-4 rounded-xl text-center space-y-2">
+                <!-- Feedback loaded dynamically -->
+            </div>
+        </div>
+        
+    </div>
+    
+
+    </main>
+
+    <!-- SHARED FOOTER -->
+    <footer id="foot-fresher" class="bg-slate-900 border-t border-slate-950 px-6 py-8 text-slate-400 text-xs mt-12 shrink-0">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-2">
+                <span class="font-space font-bold uppercase text-white tracking-wider text-xs">ALEX.DEV</span>
+            </div>
+            <p class="text-[10px] text-slate-500 text-center md:text-right leading-relaxed">© 2026 Alex.Dev. Graduating to build next-generation software.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE CLIENT-SIDE JAVASCRIPT ENGINE -->
+    <script>
+        function navigateTo(pageId) {
+            document.querySelectorAll('.page-view').forEach(p => p.classList.add('hidden'));
+            const target = document.getElementById('page-' + pageId);
+            if (target) target.classList.remove('hidden');
+
+            const theme = 'fresher';
+            document.querySelectorAll('.nav-btn').forEach(b => {
+                b.classList.remove('text-indigo-600', 'border-b-2', 'border-indigo-600', 'text-amber-800', 'border-amber-800', 'text-yellow-500', 'border-yellow-500', 'text-slate-900', 'border-slate-900', 'text-emerald-700', 'border-emerald-700', 'text-blue-100', 'text-yellow-300', 'border-b-2', 'border-yellow-300');
+                if (theme === 'flipkart') {
+                    b.classList.remove('text-slate-400');
+                    b.classList.add('text-blue-100');
+                } else {
+                    b.classList.add('text-slate-400');
+                }
+            });
+
+            const activeBtn = document.getElementById('btn-' + pageId);
+            if (activeBtn) {
+                if (theme === 'flipkart') {
+                    activeBtn.classList.remove('text-blue-100');
+                    activeBtn.classList.add('text-yellow-300', 'border-b-2', 'border-yellow-300');
+                } else {
+                    activeBtn.classList.remove('text-slate-400');
+                    if (theme === 'hospital') activeBtn.classList.add('text-indigo-600', 'border-b-2', 'border-indigo-600');
+                    else if (theme === 'coffee') activeBtn.classList.add('text-amber-800', 'border-b-2', 'border-amber-800');
+                    else if (theme === 'kronos' || theme === 'showcase') activeBtn.classList.add('text-yellow-500', 'border-b-2', 'border-yellow-500');
+                    else activeBtn.classList.add('text-indigo-600', 'border-b-2', 'border-indigo-600');
+                }
+            }
+        }
+
+        function openBookingTab() {
+            navigateTo('fresher' === 'hospital' ? 'book' : 'fresher' === 'coffee' ? 'menu' : 'fresher' === 'kronos' || 'fresher' === 'showcase' ? 'customizer' : 'fresher' === 'transport' ? 'shipment' : 'fresher' === 'fresher' ? 'quiz' : 'home');
+        }
+
+        function triggerInteractiveConfetti() {
+            if (typeof confetti === 'function') {
+                confetti({ particleCount: 100, spread: 75, origin: { y: 0.6 } });
+            }
+        }
+
+        function toggleSandboxModal(id, show) {
+            const backdrop = document.getElementById('modal-backdrop-' + id);
+            if (backdrop) {
+                if (show) {
+                    backdrop.classList.remove('hidden');
+                    backdrop.classList.add('flex');
+                } else {
+                    backdrop.classList.add('hidden');
+                    backdrop.classList.remove('flex');
+                }
+            }
+        }
+
+        function triggerDynamicContactSubmit() {
+            triggerInteractiveConfetti();
+            alert('Your request has been securely registered! Our team will follow up within 12 minutes.');
+        }
+
+        function triggerDynamicNewsletterSubmit(secId) {
+            const input = document.getElementById('newsletter-email-' + secId);
+            const val = input ? input.value.trim() : '';
+            if (!val || !val.includes('@')) {
+                alert('Please enter a valid email address!');
+                return;
+            }
+            triggerInteractiveConfetti();
+            alert('Success! ' + val + ' has been successfully subscribed to our newsletter.');
+            if (input) input.value = '';
+        }
+
+        function toggleFAQ(idx) {
+            const el = document.getElementById('faq-ans-' + idx);
+            const icon = document.getElementById('faq-icon-' + idx);
+            if (el) {
+                const isHidden = el.classList.contains('hidden');
+                if (isHidden) {
+                    el.classList.remove('hidden');
+                    if (icon) icon.style.transform = 'rotate(45deg)';
+                } else {
+                    el.classList.add('hidden');
+                    if (icon) icon.style.transform = 'rotate(0deg)';
+                }
+            }
+        }
+
+        // --- HOSPITAL PRESET JS ---
+        let bookingData = { specialty: '', doctor: '', date: '', time: '' };
+        let activeStep = 1;
+        const medicalSpecs = {
+            'Cardiology': [{ name: 'Dr. Sarah Jenkins, MD', title: 'Chief of Cardiology', reviews: '⭐ 4.9' }],
+            'Neurology': [{ name: 'Dr. Marcus Vance, PhD', title: 'Head of Neurology', reviews: '⭐ 4.8' }],
+            'Pediatrics': [{ name: 'Dr. Alisha Patel, MD', title: 'Pediatric Specialist', reviews: '⭐ 5.0' }]
+        };
+
+        function filterDepartment(dept) {
+            document.querySelectorAll('.dept-btn').forEach(b => {
+                b.classList.remove('bg-emerald-600', 'text-white');
+                b.classList.add('hover:bg-slate-50', 'text-slate-500');
+            });
+            const activeB = document.getElementById('dept-' + dept);
+            if (activeB) {
+                activeB.classList.remove('hover:bg-slate-50', 'text-slate-500');
+                activeB.classList.add('bg-emerald-600', 'text-white');
+            }
+
+            const title = document.getElementById('dept-title-selected');
+            const desc = document.getElementById('dept-desc-selected');
+            const grid = document.getElementById('dept-cards-grid');
+
+            if (!title || !desc || !grid) return;
+
+            if (dept === 'all' || dept === 'cardiology') {
+                title.innerText = 'Cardiology & Cardiovascular';
+                desc.innerText = 'Centering heart rhythm restoration and clinical stress diagnostics.';
+                grid.innerHTML = '<div class="p-3 bg-slate-50 border rounded-lg"><h5 class="font-bold text-xs">Heart Cath Lab</h5><p class="text-[10px] text-slate-400 mt-1">Surgical corridors.</p></div>';
+            } else if (dept === 'neurology') {
+                title.innerText = 'Neurological Sciences';
+                desc.innerText = 'Focusing on visual clinical diagnostics and neurological procedures.';
+                grid.innerHTML = '<div class="p-3 bg-slate-50 border rounded-lg"><h5 class="font-bold text-xs">MRI Wing</h5><p class="text-[10px] text-slate-400 mt-1">Slices scanning.</p></div>';
+            } else {
+                title.innerText = 'Pediatric Outpatient Clinic';
+                desc.innerText = 'Compassionate neonatal therapies and children healthcare.';
+                grid.innerHTML = '<div class="p-3 bg-slate-50 border rounded-lg"><h5 class="font-bold text-xs">Neonatal ICU</h5><p class="text-[10px] text-slate-400 mt-1">Full shift triage.</p></div>';
+            }
+        }
+
+        function setBookingSpecialty(spec) {
+            bookingData.specialty = spec;
+            const sub = document.getElementById('summary-specialty');
+            if (sub) sub.innerText = spec;
+
+            const docsList = document.getElementById('booking-doctors-list');
+            if (docsList) {
+                docsList.innerHTML = '';
+                const list = medicalSpecs[spec] || [];
+                list.forEach(doc => {
+                    docsList.innerHTML += `
+                    <div onclick="setBookingDoctor('${doc.name}')" class="p-3 rounded-xl border bg-slate-50 hover:bg-emerald-50/10 cursor-pointer flex justify-between items-center text-xs font-bold">
+                        <div>${doc.name}<span class="text-[9px] text-slate-400 block font-normal">${doc.title} • ${doc.reviews}</span></div>
+                    </div>`;
+                });
+            }
+            nextBookingStep();
+        }
+
+        function setBookingDoctor(doc) {
+            bookingData.doctor = doc;
+            const sub = document.getElementById('summary-doctor');
+            if (sub) sub.innerText = doc;
+            nextBookingStep();
+        }
+
+        function setBookingTime(time) {
+            bookingData.time = time;
+            document.querySelectorAll('.time-btn').forEach(b => {
+                b.classList.remove('bg-emerald-600', 'text-white', 'border-emerald-600');
+            });
+            event.target.classList.add('bg-emerald-600', 'text-white', 'border-emerald-600');
+            bookingData.date = 'July 18, 2026';
+            const sub = document.getElementById('summary-slot');
+            if (sub) sub.innerText = bookingData.date + ' at ' + time;
+            nextBookingStep();
+        }
+
+        function selectDoctorToBook(name, specialty) {
+            bookingData.specialty = specialty;
+            bookingData.doctor = name;
+            const subS = document.getElementById('summary-specialty');
+            const subD = document.getElementById('summary-doctor');
+            if (subS) subS.innerText = specialty;
+            if (subD) subD.innerText = name;
+            navigateTo('book');
+            activeStep = 3;
+            showBookingStep(3);
+        }
+
+        function showBookingStep(step) {
+            for (let i = 1; i <= 4; i++) {
+                const pane = document.getElementById('booking-step-' + i);
+                const lbl = document.getElementById('step-lbl-' + i);
+                if (pane) pane.classList.add('hidden');
+                if (lbl) lbl.classList.remove('text-emerald-600', 'font-bold');
+            }
+            const activePane = document.getElementById('booking-step-' + step);
+            const activeLbl = document.getElementById('step-lbl-' + step);
+            if (activePane) activePane.classList.remove('hidden');
+            if (activeLbl) activeLbl.classList.add('text-emerald-600', 'font-bold');
+
+            const prev = document.getElementById('prevBtn');
+            if (prev) {
+                if (step > 1) prev.classList.remove('invisible');
+                else prev.classList.add('invisible');
+            }
+        }
+
+        function nextBookingStep() {
+            if (activeStep === 4) {
+                triggerInteractiveConfetti();
+                const container = document.getElementById('booking-widget-container');
+                if (container) {
+                    container.innerHTML = `
+                    <div class="p-8 text-center space-y-4">
+                        <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto"><i data-lucide="check" class="w-6 h-6"></i></div>
+                        <h3 class="font-bold text-slate-900">Consultation Registered</h3>
+                        <p class="text-xs text-slate-500">Your secure patient intake ticket OMNI-28329-JD has been generated.</p>
+                    </div>`;
+                    lucide.createIcons();
+                }
+                return;
+            }
+            activeStep++;
+            showBookingStep(activeStep);
+        }
+
+        function prevBookingStep() {
+            if (activeStep > 1) {
+                activeStep--;
+                showBookingStep(activeStep);
+            }
+        }
+
+        function requestPrescriptionRefill(name) {
+            triggerInteractiveConfetti();
+            alert('Refill requested successfully for ' + name + '! Dispatched to pharmacist.');
+        }
+
+        // --- COFFEE SHOP JS ---
+        let cart = [];
+        function addCoffeeToCart(name, price) {
+            const item = cart.find(i => i.name === name);
+            if (item) item.qty++;
+            else cart.push({ name, price, qty: 1 });
+            renderCart();
+            triggerInteractiveConfetti();
+        }
+
+        function renderCart() {
+            const list = document.getElementById('cartItemsList');
+            const summary = document.getElementById('cartSummaryBlock');
+            if (!list || !summary) return;
+
+            if (cart.length === 0) {
+                list.innerHTML = '<p class="text-slate-400 text-center py-6">Empty basket.</p>';
+                summary.innerHTML = '';
+                return;
+            }
+
+            list.innerHTML = '';
+            let total = 0;
+            cart.forEach(item => {
+                total += item.price * item.qty;
+                list.innerHTML += `
+                <div class="flex justify-between items-center p-2 bg-slate-50 border rounded text-[11px]">
+                    <div><b>${item.name}</b><span class="text-slate-400 block">Qty: ${item.qty}</span></div>
+                    <span class="font-mono">$${(item.price * item.qty).toFixed(2)}</span>
+                </div>`;
+            });
+
+            summary.innerHTML = `
+            <div class="flex justify-between text-xs"><span>Total</span><span class="font-bold font-mono text-amber-800">$${total.toFixed(2)}</span></div>
+            <button onclick="checkoutCoffee()" class="w-full mt-2 py-2 bg-amber-800 text-white font-bold text-[10px] rounded uppercase">Checkout</button>`;
+        }
+
+        function checkoutCoffee() {
+            navigateTo('tracker');
+            const pBar = document.getElementById('brew-progress-bar');
+            const stage = document.getElementById('brew-stage-lbl');
+            const pct = document.getElementById('brew-progress-pct');
+            if (!pBar || !stage || !pct) return;
+
+            let progress = 0;
+            const stages = ['Grinding Coffee Beans...', 'Extracting Rich Espresso...', 'Steaming Normandy Milk...', 'Order pickup Table 5!'];
+            const interval = setInterval(() => {
+                progress += 10;
+                pBar.style.width = progress + '%';
+                pct.innerText = progress + '%';
+                stage.innerText = stages[Math.min(stages.length - 1, Math.floor(progress / 30))];
+                if (progress >= 100) {
+                    clearInterval(interval);
+                    triggerInteractiveConfetti();
+                    cart = [];
+                    renderCart();
+                }
+            }, 250);
+        }
+
+        // --- KRONOS WATCH JS ---
+        function setWatchMaterial(mat, price) {
+            const casing = document.getElementById('val-casing');
+            const pr = document.getElementById('val-price');
+            if (casing) casing.innerText = mat === 'titanium' ? 'Grade-5 Titanium' : 'DLC Matte Carbon';
+            if (pr) pr.innerText = '$' + price.toLocaleString();
+        }
+
+        let chronoInterval, chronoTime = 0, chronoRunning = false;
+        function toggleChrono() {
+            const btn = document.getElementById('chrono-start-btn');
+            if (chronoRunning) {
+                clearInterval(chronoInterval);
+                if (btn) btn.innerText = 'Start';
+                chronoRunning = false;
+            } else {
+                chronoInterval = setInterval(() => {
+                    chronoTime += 10;
+                    const disp = document.getElementById('chrono-display');
+                    if (disp) {
+                        const mins = Math.floor(chronoTime / 60000);
+                        const secs = Math.floor((chronoTime % 60000) / 1000);
+                        const ms = Math.floor((chronoTime % 1000) / 10);
+                        disp.innerText = (mins < 10 ? '0' : '') + mins + ':' + (secs < 10 ? '0' : '') + secs + '.' + (ms < 10 ? '0' : '') + ms;
+                    }
+                }, 10);
+                if (btn) btn.innerText = 'Pause';
+                chronoRunning = true;
+            }
+        }
+
+        function lapChrono() {
+            const list = document.getElementById('chrono-laps');
+            if (!list) return;
+            const formatted = document.getElementById('chrono-display').innerText;
+            list.innerHTML += '<p class="py-1 border-b border-slate-900">Lap: ' + formatted + '</p>';
+        }
+
+        function resetChrono() {
+            clearInterval(chronoInterval);
+            chronoTime = 0;
+            chronoRunning = false;
+            const disp = document.getElementById('chrono-display');
+            if (disp) disp.innerText = '00:00.00';
+            const btn = document.getElementById('chrono-start-btn');
+            if (btn) btn.innerText = 'Start';
+            const laps = document.getElementById('chrono-laps');
+            if (laps) laps.innerHTML = '';
+        }
+
+        // --- SAAS JS ---
+        function sendMockAPI() {
+            const consoleBox = document.getElementById('apiResponseConsole');
+            if (!consoleBox) return;
+            consoleBox.innerHTML += '<p class="text-indigo-400 mt-1">[POST] Initiating ledger handshake...</p>';
+            setTimeout(() => {
+                consoleBox.innerHTML += '<p class="text-emerald-500">[201 OK] {"reconciled": true, "txnId": "AURA-8329-X"}</p>';
+                triggerInteractiveConfetti();
+            }, 500);
+        }
+
+        function calcROISavings() {
+            const vol = parseFloat(document.getElementById('volRange').value);
+            const fee = parseFloat(document.getElementById('feeRange').value);
+            const lblV = document.getElementById('vol-lbl');
+            const lblF = document.getElementById('fee-lbl');
+            if (lblV) lblV.innerText = '$' + vol.toLocaleString();
+            if (lblF) lblF.innerText = fee + '%';
+            const savings = Math.round(vol * (fee / 100) * 0.92 * 12);
+            const lblS = document.getElementById('savings-lbl');
+            if (lblS) lblS.innerText = '$' + savings.toLocaleString();
+        }
+
+        // --- DELIVERY APP JS ---
+        function calcDeliveryQuote() {
+            const w = parseFloat(document.getElementById('delWeight').value) || 0;
+            const d = parseFloat(document.getElementById('delDist').value) || 0;
+            const quote = (w * 1.5 + d * 0.8 + 2.5).toFixed(2);
+            const el = document.getElementById('delQuoteVal');
+            if (el) el.innerText = '$' + quote;
+        }
+
+        // --- PORTFOLIO ARCHIVE JS ---
+        function filterArchive() {
+            const q = document.getElementById('archiveSearch').value.toLowerCase();
+            document.querySelectorAll('.archive-card').forEach(card => {
+                const text = card.innerText.toLowerCase() + card.getAttribute('data-tags');
+                if (text.includes(q)) card.classList.remove('hidden');
+                else card.classList.add('hidden');
+            });
+        }
+
+        // --- HOTEL SUITES RESERVATION JS ---
+        function calcSuiteReservation() {
+            const suite = document.getElementById('suiteType').value;
+            const nights = parseFloat(document.getElementById('suiteNights').value) || 0;
+            const base = suite === 'ocean' ? 280 : 750;
+            const total = (base * nights).toFixed(2);
+            const el = document.getElementById('suiteRateVal');
+            if (el) el.innerText = '$' + total;
+        }
+
+        // --- GLOBAL CARGO TRANSPORT JS ---
+        let activeCargoInterval = null;
+        let cargoSimulationActive = false;
+
+        function startCargoSimulation() {
+            if (cargoSimulationActive) {
+                if (activeCargoInterval) clearInterval(activeCargoInterval);
+            }
+
+            const cargoName = document.getElementById('cargoName').value.trim() || 'Industrial Microchips';
+            const category = document.getElementById('cargoCategory').value;
+            const weight = document.getElementById('cargoWeight').value || '1250';
+            const cbm = document.getElementById('cargoCbm').value || '4.5';
+            const origin = document.getElementById('cargoOrigin').value.trim() || 'Shanghai, China';
+            const dest = document.getElementById('cargoDest').value.trim() || 'Rotterdam, Netherlands';
+            const mode = document.getElementById('cargoMode').value;
+
+            // Generate tracking ID
+            const trackingId = 'TG-' + Math.floor(1000 + Math.random() * 9000) + '-' + (mode === 'Air' ? 'AP' : mode === 'Sea' ? 'OC' : 'LD');
+
+            window.activeShipment = {
+                trackingId: trackingId,
+                cargoName: cargoName,
+                category: category,
+                weight: weight,
+                cbm: cbm,
+                origin: origin,
+                dest: dest,
+                mode: mode,
+                status: 'Origin Pickup',
+                progress: 0,
+                step: 1,
+                logs: [
+                    'CARGO MANIFEST CREATED: ' + cargoName + ' (' + category + ') ready for dispatch.'
+                ]
+            };
+
+            // Switch view empty vs simulation container
+            document.getElementById('simulationEmptyState').classList.add('hidden');
+            const simContainer = document.getElementById('simulationContainer');
+            simContainer.classList.remove('hidden');
+
+            // Reset UI states
+            document.getElementById('simTrackingId').innerText = trackingId;
+            document.getElementById('simOriginLabel').innerText = origin.split(',')[0];
+            document.getElementById('simDestLabel').innerText = dest.split(',')[0];
+
+            const simCarrierIcon = document.getElementById('simCarrierIcon');
+            if (mode === 'Air') {
+                simCarrierIcon.setAttribute('data-lucide', 'plane');
+            } else if (mode === 'Sea') {
+                simCarrierIcon.setAttribute('data-lucide', 'ship');
+            } else {
+                simCarrierIcon.setAttribute('data-lucide', 'truck');
+            }
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            }
+
+            // Run simulation stepper
+            cargoSimulationActive = true;
+            let currentStep = 1;
+            let currentProgress = 0;
+
+            const logsDiv = document.getElementById('simLogs');
+            logsDiv.innerHTML = '';
+
+            function addSimLog(msg) {
+                const time = new Date().toLocaleTimeString();
+                const logLine = document.createElement('div');
+                logLine.className = 'py-0.5 border-b border-slate-900/40 flex justify-between gap-2';
+                logLine.innerHTML = '<span class="text-indigo-400 font-bold">[' + time + ']</span> <span class="text-slate-300 flex-grow">' + msg + '</span>';
+                logsDiv.appendChild(logLine);
+                logsDiv.scrollTop = logsDiv.scrollHeight;
+                window.activeShipment.logs.push('[' + time + '] ' + msg);
+            }
+
+            addSimLog('Carriage request accepted by Transglobal Unified Dispatch.');
+            addSimLog('Assigning appropriate carrier container and securing load locks...');
+
+            const updateStepUI = (step) => {
+                for (let i = 1; i <= 5; i++) {
+                    const stepEl = document.getElementById('simStep' + i);
+                    if (stepEl) {
+                        stepEl.className = 'text-center p-2 rounded-lg transition-all duration-300 ' +
+                            (i === step ? 'bg-indigo-600 text-white border border-indigo-400 scale-[1.03]' :
+                             i < step ? 'bg-emerald-950/80 text-emerald-400 border border-emerald-800' :
+                             'bg-slate-900/40 text-slate-500 border border-transparent');
+                        
+                        const icon = stepEl.querySelector('i');
+                        if (icon) {
+                            if (i < step) {
+                                icon.className = 'w-4 h-4 mx-auto text-emerald-400 mb-1';
+                            } else if (i === step) {
+                                icon.className = 'w-4 h-4 mx-auto text-white mb-1';
+                            } else {
+                                icon.className = 'w-4 h-4 mx-auto text-slate-500 mb-1';
+                            }
+                        }
+                    }
+                }
+            };
+
+            const statusMessages = {
+                1: { badge: 'Origin Pickup', log: 'Transporter custody assumed at ' + origin + '. Commencing intermodal routing...' },
+                2: { badge: 'Customs Check', log: 'Arrived at international dispatch terminal. Processing customs clearance, duty declarations, and automated manifest locks...' },
+                3: { badge: 'In Transit', log: 'Customs cleared! Loading cargo on intermodal ' + (mode === 'Air' ? 'Air Cargo Jetliner' : mode === 'Sea' ? 'Maritime Mega Containership' : 'EV Heavy Cargo Semi') + ' bound for ' + dest + '.' },
+                4: { badge: 'Port Arrival', log: 'Vessel arrived at ' + dest + ' terminal hub. Performing off-dock discharge and destination import safety audits...' },
+                5: { badge: 'Delivered', log: 'Last-mile courier completed. Cargo hand-delivered successfully to consignee! Shipping SLA: MET PERFECTLY.' }
+            };
+
+            updateStepUI(1);
+            document.getElementById('simStatusBadge').innerText = statusMessages[1].badge;
+            document.getElementById('simStatusBadge').className = 'px-2 py-0.5 bg-amber-950/80 text-amber-400 border border-amber-800 rounded font-bold uppercase text-[9px] tracking-wider font-mono animate-pulse';
+            addSimLog(statusMessages[1].log);
+
+            const progressBar = document.getElementById('simProgressBar');
+            const progressPct = document.getElementById('simProgressPct');
+            const routeProgressLine = document.getElementById('simRouteProgressLine');
+            const carrierAgent = document.getElementById('simCarrierAgent');
+
+            progressBar.style.width = '0%';
+            progressPct.innerText = '0%';
+            routeProgressLine.style.width = '0%';
+            carrierAgent.style.left = '10%';
+
+            let stepTimer = 0;
+            activeCargoInterval = setInterval(() => {
+                stepTimer += 1;
+                currentProgress = Math.min(100, Math.round((stepTimer / 50) * 100));
+                
+                progressBar.style.width = currentProgress + '%';
+                progressPct.innerText = currentProgress + '%';
+                routeProgressLine.style.width = (currentProgress * 0.8) + '%';
+                carrierAgent.style.left = (10 + currentProgress * 0.8) + '%';
+
+                let step = 1;
+                if (currentProgress >= 100) step = 5;
+                else if (currentProgress >= 75) step = 4;
+                else if (currentProgress >= 50) step = 3;
+                else if (currentProgress >= 25) step = 2;
+
+                if (step !== currentStep) {
+                    currentStep = step;
+                    window.activeShipment.step = step;
+                    updateStepUI(step);
+                    
+                    const meta = statusMessages[step];
+                    document.getElementById('simStatusBadge').innerText = meta.badge;
+                    if (step === 5) {
+                        document.getElementById('simStatusBadge').className = 'px-2 py-0.5 bg-emerald-950/80 text-emerald-400 border border-emerald-800 rounded font-bold uppercase text-[9px] tracking-wider font-mono';
+                        document.getElementById('simDestNode').className = 'w-3 h-3 bg-emerald-500 rounded-full border border-white shadow-lg animate-ping';
+                    } else if (step === 3) {
+                        document.getElementById('simStatusBadge').className = 'px-2 py-0.5 bg-blue-950/80 text-blue-400 border border-blue-800 rounded font-bold uppercase text-[9px] tracking-wider font-mono';
+                    } else {
+                        document.getElementById('simStatusBadge').className = 'px-2 py-0.5 bg-amber-950/80 text-amber-400 border border-amber-800 rounded font-bold uppercase text-[9px] tracking-wider font-mono animate-pulse';
+                    }
+
+                    addSimLog(meta.log);
+
+                    if (step === 5) {
+                        clearInterval(activeCargoInterval);
+                        cargoSimulationActive = false;
+                        window.activeShipment.status = 'Delivered';
+                        triggerInteractiveConfetti();
+                        addSimLog('SUCCESS: Carriage simulation finished. Delivering world-class logistics.');
+                    }
+                }
+
+                if (stepTimer % 10 === 0 && currentStep === 3) {
+                    const speed = mode === 'Air' ? 'Cruise altitude: 36,000 FT • Airspeed: 512 mph' : mode === 'Sea' ? 'Maritime Heading: 245° • Velocity: 21 Knots' : 'Highway Speed: 62 mph • Autopilot engaged';
+                    addSimLog('Telemetry check: ' + speed + ' • Cargo environment stable • GPS active.');
+                }
+
+            }, 240); // ~12 seconds complete run
+        }
+
+        function searchCargo() {
+            const inputId = document.getElementById('cargoTrackingInput').value.trim();
+            const resultBox = document.getElementById('trackingResult');
+            
+            if (!inputId) {
+                alert('Please enter a valid tracking ID first.');
+                return;
+            }
+
+            resultBox.classList.remove('hidden');
+
+            const trackIdEl = document.getElementById('trackResultId');
+            const trackNameEl = document.getElementById('trackResultName');
+            const trackBadgeEl = document.getElementById('trackResultBadge');
+            const trackOriginEl = document.getElementById('trackResultOrigin');
+            const trackDestEl = document.getElementById('trackResultDest');
+            const trackMilestonesList = document.getElementById('trackMilestonesList');
+
+            trackMilestonesList.innerHTML = '';
+
+            if (window.activeShipment && window.activeShipment.trackingId === inputId) {
+                const s = window.activeShipment;
+                trackIdEl.innerText = s.trackingId;
+                trackNameEl.innerText = s.cargoName;
+                trackOriginEl.innerText = s.origin;
+                trackDestEl.innerText = s.dest;
+                trackBadgeEl.innerText = s.status;
+
+                if (s.status === 'Delivered') {
+                    trackBadgeEl.className = 'px-2 py-0.5 bg-emerald-50 text-emerald-800 border border-emerald-200 rounded font-bold uppercase text-[9px] font-mono';
+                } else {
+                    trackBadgeEl.className = 'px-2 py-0.5 bg-amber-50 text-amber-800 border border-amber-200 rounded font-bold uppercase text-[9px] font-mono animate-pulse';
+                }
+
+                s.logs.forEach(log => {
+                    const line = document.createElement('div');
+                    line.className = 'flex items-start gap-2 border-l-2 border-indigo-200 pl-3 pb-3 relative';
+                    line.innerHTML = '<span class="absolute -left-[5px] top-1 w-2 h-2 rounded-full bg-indigo-600"></span><span class="text-slate-600">' + log + '</span>';
+                    trackMilestonesList.appendChild(line);
+                });
+            } else {
+                trackIdEl.innerText = inputId;
+                trackNameEl.innerText = 'Precision Aerospace Castings';
+                trackOriginEl.innerText = 'Shenzhen Terminal, China';
+                trackDestEl.innerText = 'Frankfurt Airport Terminal, Germany';
+                trackBadgeEl.innerText = 'Delivered';
+                trackBadgeEl.className = 'px-2 py-0.5 bg-emerald-50 text-emerald-800 border border-emerald-200 rounded font-bold uppercase text-[9px] font-mono';
+
+                const milestones = [
+                    'SZX TERMINAL: Cargo accepted and weighed at origin flight deck.',
+                    'CUSTOMS SHIELD: Origin custom clearance approved under clearance code CN-77291.',
+                    'AIRWAY ROUTE: Departed Shenzhen (SZX) flight path SQ-921. Cruising Mach 0.81.',
+                    'FRA TERMINAL: Ground crew handled container unloading and unlocked digital cargo seals.',
+                    'FINAL DELIVERED: Hand-delivered with sign-off to AeroCorp Logistics Officer. Carriage SLA met flawlessly!'
+                ];
+
+                milestones.forEach((m, idx) => {
+                    const line = document.createElement('div');
+                    line.className = 'flex items-start gap-2 border-l-2 border-emerald-200 pl-3 pb-3 relative';
+                    line.innerHTML = '<span class="absolute -left-[5px] top-1 w-2 h-2 rounded-full bg-emerald-500"></span><span class="text-slate-600 font-medium">' + m + '</span>';
+                    trackMilestonesList.appendChild(line);
+                });
+            }
+        }
+
+        // --- Junior Dev (Fresher) Preset JS Logic ---
+        let selectedFresherCategory = 'all';
+
+        function filterFresherCategory(category) {
+            selectedFresherCategory = category;
+            
+            // Toggle active visual states on category buttons
+            document.querySelectorAll('.fresher-cat-btn').forEach(btn => {
+                if (btn.id === 'fresher-cat-' + category) {
+                    btn.classList.remove('text-slate-600', 'hover:bg-slate-50');
+                    btn.classList.add('bg-indigo-600', 'text-white');
+                } else {
+                    btn.classList.add('text-slate-600', 'hover:bg-slate-50');
+                    btn.classList.remove('bg-indigo-600', 'text-white');
+                }
+            });
+
+            filterFresherProjects();
+        }
+
+        function filterFresherProjects() {
+            const query = (document.getElementById('projectSearch')?.value || '').toLowerCase();
+            document.querySelectorAll('.fresher-project-card').forEach(card => {
+                const cat = card.getAttribute('data-category');
+                const tags = card.getAttribute('data-tags');
+                const title = card.querySelector('h4')?.innerText.toLowerCase() || '';
+                const desc = card.querySelector('p')?.innerText.toLowerCase() || '';
+
+                const matchesCategory = (selectedFresherCategory === 'all' || cat === selectedFresherCategory);
+                const matchesSearch = !query || tags.includes(query) || title.includes(query) || desc.includes(query);
+
+                if (matchesCategory && matchesSearch) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        let demoInterval = null;
+        function showProjectDemo(projectId) {
+            const modal = document.getElementById('demoModal');
+            const term = document.getElementById('demoTerminalOutput');
+            const title = document.getElementById('demoModalTitle');
+            if (!modal || !term || !title) return;
+
+            modal.classList.remove('hidden');
+            term.innerHTML = '';
+            if (demoInterval) clearInterval(demoInterval);
+
+            let logs = [];
+            if (projectId === 'educonnect') {
+                title.innerText = 'EduConnect WebSocket Simulator';
+                logs = [
+                    'Initializing local Node.js environment...',
+                    'Binding express app and importing socket.io dependencies...',
+                    'Successfully connected to Local Redis caching layer.',
+                    'Server running at http://localhost:8080.',
+                    'Establishing client workspace connection on socket #8812...',
+                    'EVENT: "student_join" from User "guest_user_992"',
+                    'Redis cache hit: fetched message logs for channel "Distributed-Systems-Lab"',
+                    'SEND: Broadcast payload: { author: "Prof. Voss", message: "Deadline is midnight" }',
+                    'SUCCESS: SLA metric: message propagated to all 42 sockets in 4ms.',
+                    'SYSTEM: Benchmark check - CPU: 1.2%, Memory: 42MB. Running smoothly.'
+                ];
+            } else if (projectId === 'visiontag') {
+                title.innerText = 'VisionTag CNN PyTorch Trainer';
+                logs = [
+                    'Importing torch, torchvision, and cv2 components...',
+                    'Checking hardware devices - NVIDIA CUDA available: false. Falling back to CPU mode.',
+                    'Loading CIFAR-10 training datasets (50,000 images, 10 labels)...',
+                    'Compiling custom CNN architecture: Conv2D -> BatchNorm -> ReLU -> MaxPooling -> Linear.',
+                    'Epoch 1/5 | Batch 100/500 | Training Loss: 1.428 | Validation Loss: 1.391',
+                    'Epoch 2/5 | Batch 200/500 | Training Loss: 0.941 | Validation Loss: 0.892',
+                    'Epoch 5/5 | Batch 500/500 | Training Loss: 0.214 | Validation Loss: 0.288',
+                    'Saving model state dictionary to "model_weights.pth"...',
+                    'Inferencing on sample test image: "/assets/test_truck.png"...',
+                    'PREDICTION RESULT: Class "Truck" (Confidence: 94.8%). Validation succeeded!'
+                ];
+            } else if (projectId === 'compiler') {
+                title.innerText = 'MicroC Compiler Assembler Compiler';
+                logs = [
+                    'Scanning source file "fibonacci.uc"...',
+                    'LEXICAL ANALYSIS: Extracted 14 tokens, 2 variable IDs, 1 conditional token.',
+                    'PARSING SYSTEM: AST tree node root compiled: <ProgramNode>',
+                    'SEMTANTIC CHECK: Verification successful. Variable boundaries intact.',
+                    'CODE GENERATION: Initializing Intel syntax x86 asm writer...',
+                    'WRITING: MOV EAX, 0 -> write register state',
+                    'WRITING: ADD EBX, ECX -> sum values',
+                    'WRITING: CMP EAX, 10 -> verify loop bounds',
+                    'SUCCESS: Object file generated successfully: "fibonacci.o" (1,240 bytes).',
+                    'Execution of Fibonacci demo compiled without errors.'
+                ];
+            }
+
+            let index = 0;
+            const appendLog = () => {
+                if (index < logs.length) {
+                    const line = document.createElement('div');
+                    line.className = 'font-mono text-emerald-400 border-b border-slate-900/40 pb-1.5';
+                    line.innerHTML = '<span class="text-slate-500 font-bold">>>></span> ' + logs[index];
+                    term.appendChild(line);
+                    term.scrollTop = term.scrollHeight;
+                    index++;
+                } else {
+                    clearInterval(demoInterval);
+                }
+            };
+
+            appendLog();
+            demoInterval = setInterval(appendLog, 800);
+        }
+
+        function closeProjectDemo() {
+            const modal = document.getElementById('demoModal');
+            if (modal) modal.classList.add('hidden');
+            if (demoInterval) clearInterval(demoInterval);
+        }
+
+        // Terminal Shell Simulator
+        function handleTerminalCommand(event) {
+            if (event.key !== 'Enter') return;
+            const input = document.getElementById('terminal-input');
+            const history = document.getElementById('terminal-history');
+            if (!input || !history) return;
+
+            const cmd = input.value.trim().toLowerCase();
+            input.value = '';
+
+            const userLine = document.createElement('div');
+            userLine.className = 'text-slate-400 mt-2 font-bold';
+            userLine.innerHTML = 'guest@alex-dev:~$ <span class="text-white font-normal">' + cmd + '</span>';
+            history.appendChild(userLine);
+
+            const resultLine = document.createElement('div');
+            resultLine.className = 'mt-1 text-slate-300';
+
+            if (cmd === 'help') {
+                resultLine.innerHTML = `
+                <div class="space-y-1">
+                    <p class="text-indigo-400">Available credentials query instructions:</p>
+                    <p><span class="text-indigo-300 font-bold font-mono">about</span>    - Brief academic summary and bio description</p>
+                    <p><span class="text-indigo-300 font-bold font-mono">skills</span>   - Interactive visual ASCII skills grid</p>
+                    <p><span class="text-indigo-300 font-bold font-mono">projects</span> - View all academic systems and code artifacts</p>
+                    <p><span class="text-indigo-300 font-bold font-mono">contact</span>  - Retreive professional contact coordinates</p>
+                    <p><span class="text-indigo-300 font-bold font-mono">joke</span>     - Generate a programming or computer science joke</p>
+                    <p><span class="text-indigo-300 font-bold font-mono">clear</span>    - Wipe the console terminal view clean</p>
+                </div>`;
+            } else if (cmd === 'about') {
+                resultLine.innerHTML = `
+                <div class="space-y-1.5">
+                    <p class="text-indigo-400 font-bold">ALEX (Software Architect & Junior Dev)</p>
+                    <p>Degree: Bachelor of Science in Computer Science & Engineering (GPA 3.94)</p>
+                    <p>Academic focus: Highly optimized compiler design, distributed storage models, type-safe API scalability.</p>
+                    <p>Core Philosophy: "Write code to be read by programmers and executed efficiently by machines."</p>
+                </div>`;
+            } else if (cmd === 'skills') {
+                resultLine.innerHTML = `
+                <div class="space-y-1.5 font-mono text-[10px] text-emerald-400">
+                    <p>TypeScript [====================] 100%</p>
+                    <p>React/NextJS [==================  ] 90%</p>
+                    <p>NodeJS/Express [==================  ] 90%</p>
+                    <p>C++/Systems [================    ] 80%</p>
+                    <p>SQL/Postgres [==================  ] 90%</p>
+                </div>`;
+            } else if (cmd === 'projects') {
+                resultLine.innerHTML = `
+                <div class="space-y-1">
+                    <p class="text-indigo-400 font-bold">Selected Software Artifacts:</p>
+                    <p>1. <span class="text-white">EduConnect LMS</span>: Fully responsive learning system utilizing Redis and Socket.io.</p>
+                    <p>2. <span class="text-white">VisionTag CNN</span>: Computer vision CIFAR classifier written in PyTorch.</p>
+                    <p>3. <span class="text-white">MicroC Compiler</span>: Recursive-descent C compiler outputting x86 machine loops.</p>
+                </div>`;
+            } else if (cmd === 'contact') {
+                resultLine.innerHTML = `
+                <div class="space-y-1">
+                    <p>Email: alex.dev.graduate@gmail.com</p>
+                    <p>GitHub: github.com/alex-dev-graduate</p>
+                    <p>Phone: +41 44 200 4822 (Zurich, Switzerland)</p>
+                    <p>Status: Actively interviewing for Junior/Associate SWE positions!</p>
+                </div>`;
+            } else if (cmd === 'clear') {
+                history.innerHTML = '';
+                return;
+            } else if (cmd === 'joke') {
+                const jokes = [
+                    "Why do programmers wear glasses? Because they can't C#.",
+                    "An SQL query walks into a bar, walks up to two tables and asks: 'Can I join you?'",
+                    "There are 10 kinds of people in the world: those who understand binary, and those who don't.",
+                    "How many programmers does it take to change a light bulb? None, that's a hardware problem."
+                ];
+                resultLine.innerText = jokes[Math.floor(Math.random() * jokes.length)];
+            } else {
+                resultLine.innerHTML = 'Command not found. Type <span class="text-indigo-300 font-bold">help</span> to view lists.';
+            }
+
+            history.appendChild(resultLine);
+            const body = document.getElementById('terminal-body');
+            if (body) body.scrollTop = body.scrollHeight;
+        }
+
+        // Interview Quiz Game Logic
+        const quizQuestions = [
+            {
+                q: "Which data structure is best optimized for implementing a Least Recently Used (LRU) Cache?",
+                options: ["Singly Linked List", "Binary Search Tree", "Hash Map + Doubly Linked List", "Min-Heap Queue"],
+                correct: 2,
+                explanation: "Excellent! A Hash Map provides O(1) key-lookup, while a Doubly Linked List allows O(1) removal and updates of page priorities."
+            },
+            {
+                q: "What is the primary advantage of indexing SQL column queries?",
+                options: ["Decreases storage size", "Enables faster SELECT statements", "Speeds up INSERT speeds", "Allows null value support"],
+                correct: 1,
+                explanation: "Correct! Indexes speed up data retrieval (SELECTs), but actually increase storage size and slow down write operations (INSERTs/UPDATEs) because the indexes must be modified too."
+            },
+            {
+                q: "In Node.js, where do asynchronous I/O callbacks run after completing their operations?",
+                options: ["Directly on the V8 CPU core", "Inside the main Libuv Event Loop", "In a separate child process thread", "On the browser frame stack"],
+                correct: 1,
+                explanation: "That is correct! Node.js uses Libuv to manage non-blocking, asynchronous tasks and executes callbacks on its main loop once ready."
+            },
+            {
+                q: "What does the 'Strict Mode' compiler flag accomplish in TypeScript codebases?",
+                options: ["Forces standard semicolons", "Performs strict type-checks like noImplicitAny and strictNullChecks", "Restricts any external imports", "Increases compiler build speed"],
+                correct: 1,
+                explanation: "Brilliant! Strict mode enforces type-safety guarantees, catching implicit 'any' declarations and preventing unhandled null reference crashes."
+            }
+        ];
+
+        let currentQuestionIdx = 0;
+        let quizScore = 0;
+
+        function loadQuizQuestion() {
+            const qNum = document.getElementById('quiz-question-number');
+            const qText = document.getElementById('quiz-question-text');
+            const optCont = document.getElementById('quiz-options-container');
+            const scoreInd = document.getElementById('quiz-score-indicator');
+            const feedbackCont = document.getElementById('quiz-feedback-container');
+
+            if (!qNum || !qText || !optCont || !scoreInd || !feedbackCont) return;
+
+            feedbackCont.classList.add('hidden');
+
+            if (currentQuestionIdx >= quizQuestions.length) {
+                // Quiz completed!
+                qNum.innerText = "Challenge Completed!";
+                qText.innerHTML = `<span class="text-emerald-700 font-bold font-space">Congratulations!</span> You scored ${quizScore} out of ${quizQuestions.length}.`;
+                optCont.innerHTML = `<button onclick="resetQuiz()" class="w-full py-2.5 bg-indigo-600 text-white font-bold text-xs rounded-xl uppercase tracking-wider hover:bg-indigo-500 transition-colors">Retake Quiz</button>`;
+                scoreInd.innerText = `Final Score: ${quizScore}/${quizQuestions.length}`;
+                
+                if (quizScore === quizQuestions.length) {
+                    triggerInteractiveConfetti();
+                }
+                return;
+            }
+
+            const currentQ = quizQuestions[currentQuestionIdx];
+            qNum.innerText = `Question ${currentQuestionIdx + 1} of ${quizQuestions.length}`;
+            scoreInd.innerText = `Current Score: ${quizScore}/${currentQuestionIdx}`;
+            qText.innerText = currentQ.q;
+
+            optCont.innerHTML = '';
+            currentQ.options.forEach((opt, idx) => {
+                optCont.innerHTML += `
+                    <button onclick="selectQuizOption(${idx})" class="w-full text-left p-3 border border-slate-200 rounded-xl hover:bg-indigo-50/50 hover:border-indigo-200 transition-all text-xs font-medium focus:outline-none flex justify-between items-center">
+                        <span>${opt}</span>
+                        <span class="w-5 h-5 rounded-full border border-slate-300 flex items-center justify-center font-mono text-[9px] text-slate-400 font-bold">${String.fromCharCode(65 + idx)}</span>
+                    </button>
+                `;
+            });
+        }
+
+        function selectQuizOption(idx) {
+            const currentQ = quizQuestions[currentQuestionIdx];
+            const feedbackCont = document.getElementById('quiz-feedback-container');
+            const optCont = document.getElementById('quiz-options-container');
+
+            if (!feedbackCont || !optCont) return;
+
+            // Disable all option buttons
+            optCont.querySelectorAll('button').forEach((btn, bIdx) => {
+                btn.removeAttribute('onclick');
+                if (bIdx === currentQ.correct) {
+                    btn.className = "w-full text-left p-3 border border-emerald-300 bg-emerald-50 text-emerald-900 rounded-xl text-xs font-medium flex justify-between items-center";
+                    btn.innerHTML += '<span class="text-emerald-600 font-bold">✓</span>';
+                } else if (bIdx === idx) {
+                    btn.className = "w-full text-left p-3 border border-rose-300 bg-rose-50 text-rose-900 rounded-xl text-xs font-medium flex justify-between items-center";
+                    btn.innerHTML += '<span class="text-rose-600 font-bold">✗</span>';
+                } else {
+                    btn.className = "w-full text-left p-3 border border-slate-100 bg-slate-50/50 text-slate-400 rounded-xl text-xs font-medium flex justify-between items-center";
+                }
+            });
+
+            const isCorrect = (idx === currentQ.correct);
+            if (isCorrect) {
+                quizScore++;
+            }
+
+            feedbackCont.className = isCorrect 
+                ? "p-4 rounded-xl text-center space-y-2 border border-emerald-100 bg-emerald-50 text-emerald-800 text-xs" 
+                : "p-4 rounded-xl text-center space-y-2 border border-rose-100 bg-rose-50 text-rose-800 text-xs";
+            
+            feedbackCont.innerHTML = `
+                <p class="font-bold">${isCorrect ? "Correct answer!" : "Incorrect option!"}</p>
+                <p class="text-[11px] leading-relaxed">${currentQ.explanation}</p>
+                <button onclick="nextQuizQuestion()" class="mt-2 px-4 py-1.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-[9px] uppercase tracking-wider rounded">Next Question</button>
+            `;
+            feedbackCont.classList.remove('hidden');
+        }
+
+        function nextQuizQuestion() {
+            currentQuestionIdx++;
+            loadQuizQuestion();
+        }
+
+        function resetQuiz() {
+            currentQuestionIdx = 0;
+            quizScore = 0;
+            loadQuizQuestion();
+        }
+
+        // Flipkart E-Commerce Preset State Engine
+        const FLIPKART_PRODUCTS = [
+            { id: 1, name: "Apple iPhone 15 Pro (128GB, Natural Titanium)", price: 119900, originalPrice: 134900, category: "Electronics", rating: 4.8, reviews: "2,450", image: "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=400&q=80", tag: "Hot Seller" },
+            { id: 2, name: "Sony WH-1000XM5 ANC Wireless Headphones", price: 24999, originalPrice: 34999, category: "Electronics", rating: 4.7, reviews: "1,208", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=400&q=80", tag: "Flipkart Assured" },
+            { id: 3, name: "Samsung Crystal 4K UHD Smart TV (55 inch)", price: 42999, originalPrice: 64999, category: "Appliances", rating: 4.5, reviews: "4,902", image: "https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=400&q=80", tag: "Top Deal" },
+            { id: 4, name: "Adidas UltraBoost Running Comfort Shoes", price: 7999, originalPrice: 17999, category: "Fashion", rating: 4.6, reviews: "890", image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=80", tag: "60% OFF" },
+            { id: 5, name: "Premium Leather Ergonomic Office Chair", price: 5499, originalPrice: 12999, category: "Home & Kitchen", rating: 4.4, reviews: "560", image: "https://images.unsplash.com/photo-1505797149-43b0069ec26b?auto=format&fit=crop&w=400&q=80", tag: "Best Price" },
+            { id: 6, name: "Puma Classic Cotton Sporty Crewneck Hoodie", price: 1499, originalPrice: 2999, category: "Fashion", rating: 4.3, reviews: "1,120", image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=400&q=80", tag: "50% OFF" },
+            { id: 7, name: "Dyson V8 Absolute Cordless Stick Vacuum", price: 29999, originalPrice: 43999, category: "Appliances", rating: 4.6, reviews: "450", image: "https://images.unsplash.com/photo-1558317374-067fb5f30001?auto=format&fit=crop&w=400&q=80", tag: "Flipkart Assured" },
+            { id: 8, name: "Non-Stick Ceramic Kitchen Cookware (12-Piece)", price: 3499, originalPrice: 8999, category: "Home & Kitchen", rating: 4.5, reviews: "1,530", image: "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=400&q=80", tag: "Top Rated" }
+        ];
+
+        let flipkartCart = [];
+        let flipkartCoins = 250;
+        let activeFlipkartCoupon = "";
+        let useCoinsOffset = false;
+        let activeCategoryFilter = "all";
+        let activeSortFilter = "default";
+
+        function initFlipkartApp() {
+            renderFlipkartProducts(FLIPKART_PRODUCTS);
+            updateFlipkartCart();
+            updateSuperCoinBalance();
+        }
+
+        function renderFlipkartProducts(products) {
+            const grid = document.getElementById('flipkart-products-grid');
+            if (!grid) return;
+
+            if (products.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-12 text-slate-400 space-y-2">
+                        <i data-lucide="package-search" class="w-10 h-10 mx-auto text-slate-300"></i>
+                        <p class="text-xs font-semibold">No products found matching filters.</p>
+                    </div>
+                `;
+                if (typeof lucide !== 'undefined') lucide.createIcons();
+                return;
+            }
+
+            grid.innerHTML = products.map(p => {
+                const discountPct = Math.round(((p.originalPrice - p.price) / p.originalPrice) * 100);
+                return `
+                    <div class="bg-white rounded-xl border border-slate-100 overflow-hidden flex flex-col justify-between hover:shadow-md transition-all duration-200">
+                        <div class="relative">
+                            <img src="${p.image}" alt="${p.name}" class="w-full h-40 object-cover">
+                            <span class="absolute top-2.5 left-2.5 bg-[#2874f0] text-white text-[9px] font-bold px-2 py-0.5 rounded-md">${p.tag}</span>
+                            <button onclick="addFlipkartProductToCart(${p.id})" class="absolute bottom-2.5 right-2.5 bg-white text-blue-600 hover:bg-blue-50 border border-slate-100 w-8 h-8 rounded-full shadow-xs flex items-center justify-center transition-transform hover:scale-105" title="Add to Cart">
+                                <i data-lucide="shopping-cart" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                        <div class="p-4 space-y-1.5 flex-grow flex flex-col justify-between">
+                            <div class="space-y-1">
+                                <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wide">${p.category}</span>
+                                <h4 class="font-bold text-slate-800 text-xs line-clamp-1">${p.name}</h4>
+                                <div class="flex items-center gap-1.5">
+                                    <span class="bg-emerald-600 text-white font-extrabold text-[9px] px-1.5 py-0.5 rounded flex items-center gap-0.5">
+                                        ${p.rating} <i data-lucide="star" class="w-2.5 h-2.5 fill-white stroke-none"></i>
+                                    </span>
+                                    <span class="text-[10px] text-slate-400 font-medium">(${p.reviews})</span>
+                                </div>
+                            </div>
+                            <div class="pt-2 flex items-baseline gap-1.5">
+                                <span class="text-sm font-extrabold text-slate-950">₹${p.price.toLocaleString('en-IN')}</span>
+                                <span class="text-[11px] text-slate-400 line-through">₹${p.originalPrice.toLocaleString('en-IN')}</span>
+                                <span class="text-[10px] font-bold text-emerald-600 font-mono">${discountPct}% OFF</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+        }
+
+        function onSearchProducts() {
+            const input = document.getElementById('deal-search-input');
+            const searchVal = input ? input.value.toLowerCase().trim() : '';
+            
+            let filtered = FLIPKART_PRODUCTS.filter(p => {
+                const matchesCategory = activeCategoryFilter === "all" || p.category === activeCategoryFilter;
+                const matchesSearch = p.name.toLowerCase().includes(searchVal) || p.category.toLowerCase().includes(searchVal);
+                return matchesCategory && matchesSearch;
+            });
+
+            applySorting(filtered);
+        }
+
+        function filterFlipkartCategory(catName) {
+            activeCategoryFilter = catName;
+            
+            document.querySelectorAll('#category-filters button').forEach(b => {
+                b.className = "category-btn text-left py-1.5 px-2.5 rounded-lg text-xs font-medium text-slate-600 hover:bg-slate-50";
+            });
+
+            const activeBtnId = catName === 'Home & Kitchen' ? 'cat-Home' : 'cat-' + catName;
+            const activeBtn = document.getElementById(activeBtnId);
+            if (activeBtn) {
+                activeBtn.className = "category-btn text-left py-1.5 px-2.5 rounded-lg text-xs font-semibold text-blue-600 bg-blue-50/50";
+            }
+
+            onSearchProducts();
+        }
+
+        function sortFlipkartProducts(mode) {
+            activeSortFilter = mode;
+
+            document.querySelectorAll('.sort-btn').forEach(b => {
+                b.className = "sort-btn text-left py-1.5 px-2.5 rounded-lg text-xs font-medium text-slate-600 hover:bg-slate-50";
+            });
+
+            const activeBtn = document.getElementById('sort-' + mode);
+            if (activeBtn) {
+                activeBtn.className = "sort-btn text-left py-1.5 px-2.5 rounded-lg text-xs font-semibold text-blue-600 bg-blue-50/50";
+            }
+
+            onSearchProducts();
+        }
+
+        function applySorting(productsArray) {
+            if (activeSortFilter === 'lowHigh') {
+                productsArray.sort((a, b) => a.price - b.price);
+            } else if (activeSortFilter === 'highLow') {
+                productsArray.sort((a, b) => b.price - a.price);
+            } else if (activeSortFilter === 'rating') {
+                productsArray.sort((a, b) => b.rating - a.rating);
+            }
+            renderFlipkartProducts(productsArray);
+        }
+
+        function addFlipkartProductToCart(id) {
+            const prod = FLIPKART_PRODUCTS.find(p => p.id === id);
+            if (!prod) return;
+
+            const existing = flipkartCart.find(item => item.product.id === id);
+            if (existing) {
+                existing.quantity++;
+            } else {
+                flipkartCart.push({ product: prod, quantity: 1 });
+            }
+
+            triggerInteractiveConfetti();
+            updateFlipkartCart();
+
+            // Small dynamic notification alert
+            const alertBox = document.createElement('div');
+            alertBox.className = "fixed bottom-5 right-5 bg-slate-900 text-white text-xs font-bold px-4 py-3 rounded-lg shadow-xl z-50 flex items-center gap-2 border border-slate-800 animate-slide-up";
+            alertBox.innerHTML = `
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
+                <span>Added "${prod.name.substring(0, 20)}..." to Cart!</span>
+            `;
+            document.body.appendChild(alertBox);
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+            
+            setTimeout(() => alertBox.remove(), 2500);
+        }
+
+        function updateCartQty(id, delta) {
+            const item = flipkartCart.find(i => i.product.id === id);
+            if (!item) return;
+
+            item.quantity += delta;
+            if (item.quantity <= 0) {
+                flipkartCart = flipkartCart.filter(i => i.product.id !== id);
+            }
+
+            updateFlipkartCart();
+        }
+
+        function updateFlipkartCart() {
+            const countBadge = document.getElementById('cart-badge-count');
+            const listQty = document.getElementById('cart-items-count');
+            const summaryQty = document.getElementById('cart-summary-qty');
+            
+            const totalQty = flipkartCart.reduce((sum, item) => sum + item.quantity, 0);
+
+            if (countBadge) {
+                if (totalQty > 0) {
+                    countBadge.innerText = totalQty;
+                    countBadge.classList.remove('hidden');
+                } else {
+                    countBadge.classList.add('hidden');
+                }
+            }
+
+            if (listQty) listQty.innerText = totalQty;
+            if (summaryQty) summaryQty.innerText = totalQty;
+
+            const emptyState = document.getElementById('cart-empty-state');
+            const container = document.getElementById('cart-items-container');
+
+            if (totalQty === 0) {
+                if (emptyState) emptyState.classList.remove('hidden');
+                if (container) container.classList.add('hidden');
+                
+                // Reset invoice totals
+                document.getElementById('price-subtotal').innerText = "₹0";
+                document.getElementById('price-savings').innerText = "-₹0";
+                document.getElementById('price-coupon-discount').innerText = "-₹0";
+                document.getElementById('price-grand-total').innerText = "₹0";
+                return;
+            }
+
+            if (emptyState) emptyState.classList.add('hidden');
+            if (container) container.classList.remove('hidden');
+
+            // Render Cart Rows
+            if (container) {
+                container.innerHTML = flipkartCart.map(item => {
+                    const discount = item.product.originalPrice - item.product.price;
+                    return `
+                        <div class="py-4 flex gap-4 items-center justify-between">
+                            <div class="flex gap-3 items-center">
+                                <img src="${item.product.image}" alt="${item.product.name}" class="w-12 h-12 object-cover rounded-md border">
+                                <div>
+                                    <h4 class="font-bold text-slate-800 text-xs line-clamp-1">${item.product.name}</h4>
+                                    <p class="text-[10px] text-slate-400 font-medium">Category: ${item.product.category}</p>
+                                    <div class="flex items-center gap-1.5 mt-1">
+                                        <span class="text-xs font-bold text-slate-950">₹${item.product.price.toLocaleString('en-IN')}</span>
+                                        <span class="text-[10px] text-slate-400 line-through">₹${item.product.originalPrice.toLocaleString('en-IN')}</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4">
+                                <div class="flex items-center gap-2 border rounded-lg px-2 py-1 bg-slate-50">
+                                    <button onclick="updateCartQty(${item.product.id}, -1)" class="text-slate-500 hover:text-slate-900 font-bold text-xs px-1">-</button>
+                                    <span class="text-xs font-mono font-bold text-slate-800 w-4 text-center">${item.quantity}</span>
+                                    <button onclick="updateCartQty(${item.product.id}, 1)" class="text-slate-500 hover:text-slate-900 font-bold text-xs px-1">+</button>
+                                </div>
+                                <button onclick="updateCartQty(${item.product.id}, -${item.quantity})" class="text-xs font-semibold text-rose-500 hover:text-rose-700">Remove</button>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            // Calculation
+            let subtotal = 0;
+            let originalSubtotal = 0;
+            flipkartCart.forEach(item => {
+                subtotal += item.product.price * item.quantity;
+                originalSubtotal += item.product.originalPrice * item.quantity;
+            });
+
+            const savings = originalSubtotal - subtotal;
+            let finalCouponDiscount = 0;
+
+            if (activeFlipkartCoupon === "FLIPKART10") {
+                finalCouponDiscount = Math.round(subtotal * 0.1);
+            } else if (activeFlipkartCoupon === "BIGSAVING" && subtotal >= 10000) {
+                finalCouponDiscount = 1000;
+            }
+
+            const deliveryFee = subtotal > 499 ? 0 : 40;
+            let coinReduction = useCoinsOffset ? 100 : 0;
+            
+            const grandTotal = Math.max(0, subtotal - finalCouponDiscount + deliveryFee - coinReduction);
+
+            document.getElementById('price-subtotal').innerText = "₹" + originalSubtotal.toLocaleString('en-IN');
+            document.getElementById('price-savings').innerText = "-₹" + savings.toLocaleString('en-IN');
+            document.getElementById('price-coupon-discount').innerText = "-₹" + finalCouponDiscount.toLocaleString('en-IN');
+            document.getElementById('price-delivery').innerText = deliveryFee === 0 ? "FREE" : "₹" + deliveryFee;
+            document.getElementById('price-grand-total').innerText = "₹" + grandTotal.toLocaleString('en-IN');
+        }
+
+        function applyFlipkartCoupon() {
+            const input = document.getElementById('coupon-code-input');
+            const code = input ? input.value.toUpperCase().trim() : '';
+            const feedback = document.getElementById('coupon-feedback');
+
+            if (!feedback) return;
+            feedback.classList.remove('hidden');
+
+            if (code === "FLIPKART10") {
+                activeFlipkartCoupon = "FLIPKART10";
+                feedback.className = "text-[9px] font-semibold text-emerald-600";
+                feedback.innerText = "Coupon FLIPKART10 applied! Extra 10% instant discount.";
+                triggerInteractiveConfetti();
+            } else if (code === "BIGSAVING") {
+                // Check if subtotal is high enough
+                let subtotal = flipkartCart.reduce((sum, item) => sum + item.product.price * item.quantity, 0);
+                if (subtotal >= 10000) {
+                    activeFlipkartCoupon = "BIGSAVING";
+                    feedback.className = "text-[9px] font-semibold text-emerald-600";
+                    feedback.innerText = "Coupon BIGSAVING applied! Flat ₹1,000 off.";
+                    triggerInteractiveConfetti();
+                } else {
+                    feedback.className = "text-[9px] font-semibold text-rose-500";
+                    feedback.innerText = "BIGSAVING requires order total above ₹10,000!";
+                }
+            } else {
+                feedback.className = "text-[9px] font-semibold text-rose-500";
+                feedback.innerText = "Invalid coupon code. Try FLIPKART10 or BIGSAVING.";
+            }
+
+            updateFlipkartCart();
+        }
+
+        function toggleSuperCoinOffset() {
+            const checkbox = document.getElementById('use-supercoins-checkbox');
+            useCoinsOffset = checkbox ? checkbox.checked : false;
+            updateFlipkartCart();
+        }
+
+        function triggerFlipkartCheckout() {
+            if (flipkartCart.length === 0) {
+                alert("Your cart is empty!");
+                return;
+            }
+            const modal = document.getElementById('checkout-success-modal');
+            if (modal) modal.classList.remove('hidden');
+            triggerInteractiveConfetti();
+        }
+
+        function closeCheckoutSuccess() {
+            const modal = document.getElementById('checkout-success-modal');
+            if (modal) modal.classList.add('hidden');
+            
+            // Clear cart
+            flipkartCart = [];
+            // Award coins
+            flipkartCoins += 50;
+            updateSuperCoinBalance();
+            updateFlipkartCart();
+            navigateTo('home');
+        }
+
+        function updateSuperCoinBalance() {
+            const display = document.getElementById('supercoin-balance-display');
+            if (display) display.innerText = flipkartCoins + " Coins";
+        }
+
+        function claimPlusReward(rewardName, cost) {
+            if (flipkartCoins < cost) {
+                alert("Insufficient SuperCoins! Keep shopping to collect more coins.");
+                return;
+            }
+
+            flipkartCoins -= cost;
+            updateSuperCoinBalance();
+
+            const modal = document.getElementById('reward-success-modal');
+            const rName = document.getElementById('unlocked-reward-name');
+            if (rName) rName.innerText = rewardName;
+            if (modal) modal.classList.remove('hidden');
+            triggerInteractiveConfetti();
+        }
+
+        function closeRewardSuccess() {
+            const modal = document.getElementById('reward-success-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        // DOM Initializations
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+            const calGrid = document.getElementById('calendar-days-grid');
+            if (calGrid) {
+                calGrid.innerHTML = '';
+                for(let i=0; i<2; i++) calGrid.innerHTML += '<span></span>';
+                for(let d=1; d<=28; d++) {
+                    calGrid.innerHTML += `<button type="button" onclick="setBookingDate(${d})" class="cal-day p-1 rounded hover:bg-emerald-100 hover:text-emerald-800 font-bold transition-all">${d}</button>`;
+                }
+            }
+            filterDepartment('all');
+            loadQuizQuestion();
+
+            if ('fresher' === 'flipkart') {
+                initFlipkartApp();
+            }
+        });
+
+        // Drag-and-drop support inside live preview iframe
+        let dropIndicator = null;
+        let currentInsertIndex = -1;
+
+        function getOrCreateDropIndicator() {
+            if (!dropIndicator) {
+                dropIndicator = document.createElement('div');
+                dropIndicator.id = 'live-drop-indicator';
+                dropIndicator.className = 'w-full h-1.5 bg-indigo-600 relative my-4 rounded-full transition-all duration-150 flex items-center justify-center';
+                dropIndicator.style.boxShadow = '0 0 12px rgba(79, 70, 229, 0.9)';
+                dropIndicator.style.zIndex = '9999';
+                
+                // Pulsing indicator dot
+                const dot = document.createElement('div');
+                dot.className = 'absolute w-3 h-3 bg-indigo-600 rounded-full border-2 border-white animate-ping';
+                dropIndicator.appendChild(dot);
+
+                const centerDot = document.createElement('div');
+                centerDot.className = 'absolute w-2.5 h-2.5 bg-indigo-600 rounded-full border-2 border-white';
+                dropIndicator.appendChild(centerDot);
+
+                // Elegant drop helper badge
+                const badge = document.createElement('div');
+                badge.className = 'absolute -top-4 bg-indigo-600 text-white font-space font-bold uppercase tracking-widest text-[8px] px-2.5 py-0.5 rounded-full shadow-lg border border-indigo-400 pointer-events-none whitespace-nowrap';
+                badge.innerText = 'Drop Here to Insert';
+                dropIndicator.appendChild(badge);
+            }
+            return dropIndicator;
+        }
+
+        window.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            // Find active page view container (the visible one)
+            const activePage = Array.from(document.querySelectorAll('.page-view')).find(el => !el.classList.contains('hidden'));
+            const container = activePage || document.getElementById('page-home');
+            if (!container) return;
+
+            const children = Array.from(container.children).filter(el => el.id && el.id !== 'live-drop-indicator');
+            if (children.length === 0) {
+                const indicator = getOrCreateDropIndicator();
+                container.appendChild(indicator);
+                currentInsertIndex = 0;
+                return;
+            }
+
+            const mouseY = e.clientY;
+            let closestChild = null;
+            let insertBefore = true;
+            let minDistance = Infinity;
+            let closestIndex = 0;
+
+            children.forEach((child, index) => {
+                const rect = child.getBoundingClientRect();
+                const childMidY = rect.top + rect.height / 2;
+                const distance = Math.abs(mouseY - childMidY);
+
+                if (distance < minDistance) {
+                    minDistance = distance;
+                    closestChild = child;
+                    closestIndex = index;
+                    insertBefore = mouseY < childMidY;
+                }
+            });
+
+            if (closestChild) {
+                const indicator = getOrCreateDropIndicator();
+                if (insertBefore) {
+                    container.insertBefore(indicator, closestChild);
+                    currentInsertIndex = closestIndex;
+                } else {
+                    container.insertBefore(indicator, closestChild.nextSibling);
+                    currentInsertIndex = closestIndex + 1;
+                }
+            }
+        });
+
+        window.addEventListener('dragleave', (e) => {
+            if (e.clientX <= 0 || e.clientY <= 0 || e.clientX >= window.innerWidth || e.clientY >= window.innerHeight) {
+                const indicator = document.getElementById('live-drop-indicator');
+                if (indicator) indicator.remove();
+            }
+        });
+
+        window.addEventListener('drop', (e) => {
+            e.preventDefault();
+            const indicator = document.getElementById('live-drop-indicator');
+            if (indicator) indicator.remove();
+
+            // Find active page ID
+            const activePage = Array.from(document.querySelectorAll('.page-view')).find(el => !el.classList.contains('hidden'));
+            const pageId = activePage ? activePage.id : 'page-home';
+
+            try {
+                const dataStr = e.dataTransfer.getData('application/json');
+                if (dataStr) {
+                    const data = JSON.parse(dataStr);
+                    window.parent.postMessage({
+                        type: 'sandbox-drop',
+                        dragType: data.dragType,
+                        id: data.id,
+                        insertIndex: currentInsertIndex,
+                        pageId: pageId
+                    }, '*');
+                }
+            } catch (err) {
+                console.error('Failed to parse drag data', err);
+            }
+        });
+
+        function setBookingDate(d) {
+            document.querySelectorAll('.cal-day').forEach(b => b.classList.remove('bg-emerald-600', 'text-white'));
+            event.target.classList.add('bg-emerald-600', 'text-white');
+            bookingData.date = 'July ' + d + ', 2026';
+            const sub = document.getElementById('summary-slot');
+            if (sub) sub.innerText = bookingData.date + (bookingData.time ? ' at ' + bookingData.time : '');
+        }
+    </script>
+</body>
+</html>
