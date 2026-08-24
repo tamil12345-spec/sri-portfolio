@@ -12,7 +12,7 @@ export const PERSON = {
   linkedin: 'linkedin.com/in/tamilarasi',
   linkedinUrl: 'https://www.linkedin.com/in/sritamilarasi-thangarasu-a4198a423',
   location: 'Nambiyur, Erode, Tamil Nadu',
-  resumeUrl: '/T_SriTamilarasi_Resume.pdf',
+  resumeUrl: '/Tamilarasi resume.pdf',
 };
 
 export const SKILLS = [
