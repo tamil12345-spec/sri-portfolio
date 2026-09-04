@@ -2,6 +2,8 @@
 
 export const PERSON = {
   name: 'T. Sri Tamilarasi',
+  // TODO: drop your headshot into /public as profile.jpg
+  photoUrl: '/tamilarasi.jpeg',
   title: 'MERN Stack Developer',
   subtitle: 'Fresher · GUVI Certified — IIT Madras Research Park',
   summary: 'MERN Stack Developer certified by GUVI (IIT Madras Research Park). Proficient in React.js, Node.js, Express.js, and MongoDB, with hands-on experience building 6+ full-stack projects covering authentication, REST APIs, and responsive UI. Strong analytical mindset from a B.Sc. background, seeking an entry-level developer role to build scalable, user-focused web applications.',
@@ -19,7 +21,7 @@ export const SKILLS = [
   {
     category: 'Frontend',
     color: '#42b883',
-    items: ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap', 'React Hooks', 'React Router','Redux'],
+    items: ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap', 'React Hooks', 'React Router', 'Redux'],
   },
   {
     category: 'Backend',
@@ -29,7 +31,7 @@ export const SKILLS = [
   {
     category: 'Database',
     color: '#a78bfa',
-    items: ['MongoDB', 'Mongoose ODM','MySQL', 'CRUD Operations'],
+    items: ['MongoDB', 'Mongoose ODM', 'MySQL', 'CRUD Operations'],
   },
   {
     category: 'Tools',
@@ -53,7 +55,8 @@ export const PROJECTS = [
       'Implemented JWT-based user authentication and authorization',
       'Built restaurant, menu, cart, and order management features',
     ],
-    github: 'https://github.com/tamil12345-spec/foodie',
+    githubFrontend: 'https://github.com/tamil12345-spec/foodie',
+    githubBackend: 'https://github.com/tamil12345-spec/food-back', // TODO: real backend repo
     link: 'https://splendorous-cat-9f9c5f.netlify.app/',
   },
   {
@@ -65,12 +68,12 @@ export const PROJECTS = [
       'Implemented JWT/token-based password reset functionality',
       'Used bcrypt for secure password hashing',
     ],
-     github: 'https://github.com/tamil12345-spec/auth-frontend',
+    githubFrontend: 'https://github.com/tamil12345-spec/auth-frontend',
+    githubBackend: 'https://github.com/tamil12345-spec/auth-backend', // TODO: real backend repo
     link: 'https://strong-bonbon-2772bc.netlify.app/login',
   },
-
   {
-  id: 'tour-app',
+    id: 'tour-app',
     title: 'Tour Booking App',
     stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     bullets: [
@@ -78,48 +81,62 @@ export const PROJECTS = [
       'Implemented JWT-based authentication with bcrypt password hashing and protected/admin routes',
       'Developed an admin dashboard for managing tours and a booking/payment flow for users',
     ],
-    github: 'https://github.com/tamil12345-spec/tour-frontend',
+    githubFrontend: 'https://github.com/tamil12345-spec/tour-frontend',
+    githubBackend: 'https://github.com/tamil12345-spec/tour-backend', // TODO: real backend repo
     link: 'https://harmonious-meringue-959647.netlify.app/',
-  },
-   {
-    id: 'movie-search',
-    title: 'Movie Searching App',
-    stack: ['React.js', 'React Router', 'Redux Toolkit', 'OMDb API'],
-    bullets: [
-      'Built a full-featured movie search app using React and Redux Toolkit for state management',
-      'Integrated the OMDb API with search, type-based filtering, pagination, and a detailed movie view',
-      'Implemented a favorites system with Redux and localStorage persistence, plus error handling for failed requests',
-    ],
-     github: 'https://github.com/tamil12345-spec/movies2',
-    link: 'https://idyllic-malasada-70142e.netlify.app/',
   },
 ];
 
 export const EDUCATION = [
-  {
-    degree: 'B.Sc.',
-    institution: 'Vivekanandha Arts & Science College, Sankagiri',
-    year: '2024',
-  },
-  {
-    degree: 'HSC (12th)',
-    institution: 'Govt. Model Hr. Sec. School, Nambiyur',
-    year: '2021',
-  },
-  {
-    degree: 'SSLC (10th)',
-    institution: 'Govt. Model Hr. Sec. School, Nambiyur',
-    year: '2019',
-  },
+  { degree: 'B.Sc.', institution: 'Vivekanandha Arts & Science College, Sankagiri', year: '2024' },
+  { degree: 'HSC (12th)', institution: 'Govt. Model Hr. Sec. School, Nambiyur', year: '2021' },
+  { degree: 'SSLC (10th)', institution: 'Govt. Model Hr. Sec. School, Nambiyur', year: '2019' },
 ];
 
-// Plural array — supports one certificate today, more later without changing App.jsx
+// ─── Certifications — GUVI / IIT-M Pravartak Full Stack Programme ───
 export const CERTIFICATIONS = [
   {
-    title: 'MERN Stack Developer — Full Stack Web Development',
-    issuer: 'GUVI · IIT Madras Research Park, Chennai',
+    title: 'IIT-M Pravartak Certified Full Stack Development Course With AI Tools',
+    issuer: 'GUVI · IIT Madras Research Park (IIT-M Pravartak), Chennai',
     year: '2025',
     credentialUrl: 'https://v2.zenclass.in/certificateDownload/eYRWgwGw7utcKirZ',
+  },
+  {
+    title: 'JS Basics — Full Stack Development Programme',
+    issuer: 'GUVI · Zen Class',
+    year: '2025',
+    credentialUrl: 'https://v2.zenclass.in/certificateDownload/tSM325Msurv48Oou',
+    // TODO: add credentialUrl if GUVI provides a direct verification link for this module cert
+  },
+  {
+    title: 'HTML, CSS, Tailwind CSS — Full Stack Development Programme',
+    issuer: 'GUVI · Zen Class',
+    year: '2025',
+    credentialUrl: 'https://v2.zenclass.in/certificateDownload/cEJBZWkG3BWLUvG5',
+  },
+  {
+    title: 'Advanced JS — Full Stack Development Programme',
+    issuer: 'GUVI · Zen Class',
+    year: '2025',
+    credentialUrl: 'https://v2.zenclass.in/certificateDownload/hBkPrcwe3aIJLQdb',
+  },
+  {
+    title: 'ReactJS — Full Stack Development Programme',
+    issuer: 'GUVI · Zen Class',
+    year: '2025',
+    credentialUrl: 'https://v2.zenclass.in/certificateDownload/UcGr5u5rKQQBvNPF',
+  },
+  {
+    title: 'Database — Full Stack Development Programme',
+    issuer: 'GUVI · Zen Class',
+    year: '2025',
+    credentialUrl: 'https://v2.zenclass.in/certificateDownload/OsO3IKFPHZoV3ag8',
+  },
+  {
+    title: 'Node.js — Full Stack Development Programme',
+    issuer: 'GUVI · Zen Class',
+    year: '2025',
+    credentialUrl: 'https://v2.zenclass.in/certificateDownload/5QQdzz4AyVV572wU',
   },
 ];
 

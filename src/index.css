@@ -191,5 +191,12 @@ body {
 .delay-4 { animation-delay: 0.4s; }
 .delay-5 { animation-delay: 0.5s; }
 
+/* Used by the "Open to Work" pulsing dot in Hero (App.jsx) —
+   was missing before, added so that badge actually animates. */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.35; }
+}
+
 /* ─── Selection ─────────────────────────────────────────── */
 ::selection { background: rgba(45,168,112,0.18); color: #0f172a; }
