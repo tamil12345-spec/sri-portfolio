@@ -3,7 +3,7 @@
 export const PERSON = {
   name: 'T. Sri Tamilarasi',
   // TODO: drop your headshot into /public as profile.jpg
-  photoUrl: '/tamilarasi.jpeg',
+  photoUrl: '/profile.jpg',
   title: 'MERN Stack Developer',
   subtitle: 'Fresher · GUVI Certified — IIT Madras Research Park',
   summary: 'MERN Stack Developer certified by GUVI (IIT Madras Research Park). Proficient in React.js, Node.js, Express.js, and MongoDB, with hands-on experience building 6+ full-stack projects covering authentication, REST APIs, and responsive UI. Strong analytical mindset from a B.Sc. background, seeking an entry-level developer role to build scalable, user-focused web applications.',
@@ -14,7 +14,7 @@ export const PERSON = {
   linkedin: 'linkedin.com/in/tamilarasi',
   linkedinUrl: 'https://www.linkedin.com/in/sritamilarasi-thangarasu-a4198a423',
   location: 'Nambiyur, Erode, Tamil Nadu',
-  resumeUrl: '/Tamilarasi resume.pdf',
+  resumeUrl: '/Tamilarasi_Resume.pdf', // TODO: drop your resume into /public as Tamilarasi_Resume.pdf
 };
 
 export const SKILLS = [

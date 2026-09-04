@@ -3,19 +3,19 @@ import { Github, Linkedin, Mail, Phone, MapPin, ChevronRight, Award, Code2, Exte
 import { PERSON, SKILLS, PROJECTS, EDUCATION, CERTIFICATIONS, STRENGTHS, LANGUAGES } from './data/portfolio';
 
 const NAV_LINKS = [
-  { label: 'About',     href: '#about' },
-  { label: 'Skills',    href: '#skills' },
-  { label: 'Projects',  href: '#projects' },
+  { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Projects', href: '#projects' },
   { label: 'Education', href: '#education' },
-  { label: 'Contact',   href: '#contact' },
+  { label: 'Contact', href: '#contact' },
 ];
 
 const CAT_COLORS = {
-  Frontend:  { bg: '#e8f5ff', text: '#2563eb', border: '#bfdbfe' },
-  Backend:   { bg: '#f0fdf4', text: '#16a34a', border: '#bbf7d0' },
-  Database:  { bg: '#fdf4ff', text: '#9333ea', border: '#e9d5ff' },
-  Tools:     { bg: '#fff7ed', text: '#ea580c', border: '#fed7aa' },
-  Concepts:  { bg: '#fdf2f8', text: '#db2777', border: '#fbcfe8' },
+  Frontend: { bg: '#e8f5ff', text: '#2563eb', border: '#bfdbfe' },
+  Backend: { bg: '#f0fdf4', text: '#16a34a', border: '#bbf7d0' },
+  Database: { bg: '#fdf4ff', text: '#9333ea', border: '#e9d5ff' },
+  Tools: { bg: '#fff7ed', text: '#ea580c', border: '#fed7aa' },
+  Concepts: { bg: '#fdf2f8', text: '#db2777', border: '#fbcfe8' },
 };
 
 function scrollTo(e, href) {
@@ -76,8 +76,11 @@ function Hero() {
         <img
           src={PERSON.photoUrl}
           alt={PERSON.name}
-          className="w-32 h-32 sm:w-40 sm:h-40 rounded-2xl object-cover shrink-0"
+          width={160}
+          height={160}
+          className="w-82 h-82 sm:w-40 sm:h-40 rounded-2xl object-cover shrink-0 bg-gray-100"
           style={{ border: '1px solid rgba(0,0,0,0.08)', boxShadow: '0 8px 24px rgba(15,23,42,0.08)' }}
+          onError={(e) => { e.target.style.display = 'none'; }}
         />
 
         <div>
@@ -104,11 +107,11 @@ function Hero() {
           </p>
 
           <div className="flex flex-wrap gap-2.5 mb-8 animate-fade-up delay-2">
-            <a href={`tel:${PERSON.phone}`}         className="contact-chip"><Phone    size={12}/> {PERSON.phone}</a>
-            <a href={`mailto:${PERSON.email}`}       className="contact-chip"><Mail     size={12}/> {PERSON.email}</a>
-            <a href={PERSON.githubUrl} target="_blank" rel="noreferrer" className="contact-chip"><Github   size={12}/> {PERSON.github}</a>
-            <a href={PERSON.linkedinUrl} target="_blank" rel="noreferrer" className="contact-chip"><Linkedin size={12}/> {PERSON.linkedin}</a>
-            <span className="contact-chip" style={{ cursor: 'default' }}><MapPin size={12}/> {PERSON.location}</span>
+            <a href={`tel:${PERSON.phone}`} className="contact-chip"><Phone size={12} /> {PERSON.phone}</a>
+            <a href={`mailto:${PERSON.email}`} className="contact-chip"><Mail size={12} /> {PERSON.email}</a>
+            <a href={PERSON.githubUrl} target="_blank" rel="noreferrer" className="contact-chip"><Github size={12} /> {PERSON.github}</a>
+            <a href={PERSON.linkedinUrl} target="_blank" rel="noreferrer" className="contact-chip"><Linkedin size={12} /> {PERSON.linkedin}</a>
+            <span className="contact-chip" style={{ cursor: 'default' }}><MapPin size={12} /> {PERSON.location}</span>
           </div>
 
           <div className="flex flex-wrap gap-3 animate-fade-up delay-3">
@@ -117,11 +120,11 @@ function Hero() {
             </a>
             {PERSON.resumeUrl && (
               <a href={PERSON.resumeUrl} download className="btn-primary" style={{ background: '#0f172a' }}>
-                <Download size={14}/> Download Resume
+                <Download size={14} /> Download Resume
               </a>
             )}
             <a href={PERSON.githubUrl} target="_blank" rel="noreferrer" className="btn-ghost">
-              <Github size={14}/> GitHub
+              <Github size={14} /> GitHub
             </a>
           </div>
         </div>
@@ -407,10 +410,10 @@ function Contact() {
               </p>
               <div className="space-y-3">
                 {[
-                  { icon: <Mail     size={14}/>, label: PERSON.email,    href: `mailto:${PERSON.email}` },
-                  { icon: <Phone    size={14}/>, label: PERSON.phone,    href: `tel:${PERSON.phone}` },
-                  { icon: <Github   size={14}/>, label: PERSON.github,   href: PERSON.githubUrl, external: true },
-                  { icon: <Linkedin size={14}/>, label: PERSON.linkedin, href: PERSON.linkedinUrl, external: true },
+                  { icon: <Mail size={14} />, label: PERSON.email, href: `mailto:${PERSON.email}` },
+                  { icon: <Phone size={14} />, label: PERSON.phone, href: `tel:${PERSON.phone}` },
+                  { icon: <Github size={14} />, label: PERSON.github, href: PERSON.githubUrl, external: true },
+                  { icon: <Linkedin size={14} />, label: PERSON.linkedin, href: PERSON.linkedinUrl, external: true },
                 ].map((item, i) => (
                   <a key={i} href={item.href} target={item.external ? '_blank' : undefined} rel="noreferrer"
                     className="flex items-center gap-3 text-xs group w-fit font-semibold"
